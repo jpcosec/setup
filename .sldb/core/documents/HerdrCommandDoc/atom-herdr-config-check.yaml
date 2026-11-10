@@ -1,0 +1,25 @@
+name: atom-herdr-config-check
+path: desk/atoms/herdr/atom-herdr-config-check.md
+source_hash: 77c33711dc477327240bc64dee089abac5ffc2389e8faf95d356f736669a2874
+content_hash: 4ff8ea0c3c8b3b1180c936bb5459c7a11d47fd09db819c3026a752890ec71350
+field_hashes:
+  id: 26476e259d94e8322c4e895fb50223bbd975eded5e17bd24e2f20b8c005ac887
+  command_path: dbba5b9f58d1d0f8111a18e2b5b1204379c5b26ec1e2c31760846e90823446c4
+  command_group: 48882ab48bfdf3bef2fe65e3304e91ccfd8f74e357c183367ad6fe903fe0e697
+  synopsis: 647aeb113f9d48a67f90067a28ee52d6ead2ece7093f66a907f6218a08ca883a
+  syntax: dbba5b9f58d1d0f8111a18e2b5b1204379c5b26ec1e2c31760846e90823446c4
+  arguments: 12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126
+  tags: d716adfc057a95d949d42be2bd43fc320206d5dbe4e3190d0b4872c19e01f239
+  returns: aafe4221d26e265ce09a1162f2a7d6ec07abfc0065aef1bd6e49498811385ecd
+  example: 25eb1689b628c738934c4d8d605d7349dd158244999870e8bed91d987861daaf
+  errors: 7b06a7acd04a38eec257fdc71b3390401ec9626349164489e96caf53f28328bf
+  notes: 07a00d485c14613851b8275025ab40c962790bf6cb5f8e307513850caa7b1f56
+  provenance: 66d6c24eeab5c5343421b21b6c9504ea5c5dc1ea1bb2c127f8f642100888f870
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:config
+- type.command.reference
+- workspace.desk.atoms.herdr

@@ -1,0 +1,21 @@
+name: atom-herdr-status-client
+path: desk/atoms/herdr/atom-herdr-status-client.md
+source_hash: 2bbaa1dc7eb16b7b7cf1e0a4f6bad3a7c1d17e658f845e8da2c11ab9a471d921
+content_hash: 99eb963a12aa7466978ff66ede5ab50e1c2ec22646dfe6f9a1084f9e09f13d8f
+field_hashes:
+  id: 92b22a5a4ab93f9bf3fea90f459ed4f3e5991f170160b711f8646948bb995387
+  command_path: e85ce775a8df9e3f36d36d34ef1f5553cb4463567f5e38b57fe6962b7eb8c4ce
+  command_group: cfc31bcc34ed7f4cc7895026ae8a54f0494f73757e9f914d0f6ed90f9bc34f51
+  synopsis: eb5caf99a047e8d35b025cc2e18cca12558585d37173579bf8c5f8139c34fdc6
+  syntax: 5ce92eff218ae8ebc69f2833398edbfc8a075873919d00fab44efdadf37f6886
+  arguments: dbc2025e8ea5390ba333210a5ea6cd7b9d85d8f687749cf74ad64e49d8f71cbf
+  tags: 3346a782abf06535e7e7e98b3933cd153eceb6369a58c471731b8ac1f077e596
+  provenance: a8b6558c7ddd787992903a3a1f658f4f69ff78849e83e649c03eef8d0b147f4a
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:status
+- type.command.reference
+- workspace.desk.atoms.herdr

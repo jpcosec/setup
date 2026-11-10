@@ -1,6 +1,7 @@
 # Herdr runtime contract gaps (setup side)
 
-Status: deferred
+Status: partially resolved (2026-11-10). Items 2 and 4 are fixed; items 1 and 3
+are still open.
 
 The deskops-side work — RoleDoc-driven agent launch, per-kind runtime profiles, pinned session traces, `deskops runtime supervise` — is tracked in the deskops desk:
 
@@ -28,6 +29,8 @@ The first is preferable and lines up with the deskops feature, which already mak
 
 Two copies of one layout in two repos will drift the same way `ROLE_AGENT_SPECS` drifted from the role documents. Once deskops exposes `deskops runtime init` (it already does, via `deskops/cli/commands/runtime.py`), this script should become a thin wrapper over that CLI or be deleted. `install/init-herdr.sh` already shells out to it, so whichever way it goes, that wrapper needs updating too.
 
+**Resolved 2026-11-10:** `herdr/init_opsys.py` was deleted. `install/init-herdr.sh` now calls `deskops runtime init --root <repo> --herdr <bin>`, so the layout and the role-derived agent panes come from DeskOps alone.
+
 ## 3. Herdr keeps no agent trace, and its log grows unbounded
 
 Verified on this machine, against Herdr 0.9.0:
@@ -46,4 +49,9 @@ One thing not verified — whether `agent prompt` gets logged. No `agent.prompt`
 
 ## 4. Blocked intake
 
-`deskops inbox` does not work from this repo: `Repository id 'setup' not found in registry at '/home/jp/setup/desk/registry'`. The remedy the error suggests is `deskops repo register setup --path /home/jp/setup`. Until then, notes like this one have to live in the drawer rather than go through coordination intake.
+**Resolved 2026-11-10:** `deskops message list` works from this repo (`repo-setup`
+is registered in `desk/registry/`). Use `deskops message`, not the deprecated
+`deskops inbox` alias: passing `list` to that alias creates a message titled
+"list" instead of listing anything.
+
+Original report: `deskops inbox` did not work from this repo — `Repository id 'setup' not found in registry`, so notes had to live in the drawer rather than go through coordination intake.

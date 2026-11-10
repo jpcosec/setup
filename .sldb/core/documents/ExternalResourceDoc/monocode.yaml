@@ -1,0 +1,19 @@
+name: monocode
+path: external-resources/monocode.md
+source_hash: 4bf75efa1680eed5f3f6f8ec81a089b3b13f12c8a839e0ba9aa189778f0cb7f0
+content_hash: 546521cca0d4e7d4ed957f8b792c35e79c91c3f31f43d3c4d27be44ad32ee9a3
+field_hashes:
+  name: 698c66b0159c982fa909b2311740b658a5e88b3281f399349552328c39e18360
+  summary: 09798ae5b91e990a354e0f1bd8c7ccb6fe8595e0acb7b4f5531d69f68838d4a1
+  page: 6165be5f7c78176ec2069c9b52a4f0271952fd8a396417209113b683b34470e7
+  usage: 7dd6e327dab5c619b0b34b4a04d6d8567edfdc25f7e2a74f0a9c22e174de38c1
+  tags: fbbafd19f7987b5fe0a99aaee79c40e05f7fee03888628fe97d468ff06f9d66a
+  installed: fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:monocode
+- topic:agent-ui
+- type.external.resource
+- workspace.external-resources

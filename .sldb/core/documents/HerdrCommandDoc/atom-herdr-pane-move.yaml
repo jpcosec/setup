@@ -1,0 +1,26 @@
+name: atom-herdr-pane-move
+path: desk/atoms/herdr/atom-herdr-pane-move.md
+source_hash: 0ba8709c8d4cbbea8fc6805324bcec6595fbea98537257200fd620bfb5dea750
+content_hash: c003eccc0a9a4b6584283c3bc018116793d9b614509a6272010969bdf1d14436
+field_hashes:
+  id: 4adf0487b19c9f2485f2b40bdef1ee8b491ce4509d33ede803a4d23651174ca3
+  command_path: 746f4dbbc87c12acc1b9cbe4c1f8275fa8dc9fe85cd76182a68bd76ebcc710b9
+  command_group: b09dcc9daea96f63af6a705986e8fe3698bc0191cdbc52e87e3ac52afef3145d
+  synopsis: 2d0f7ced95c05e7c9116f58d39e2b177c9fe5838193e57410951c73338246c2d
+  syntax: 568e048b9ce0d0aca7d4be08d0a76349e00b4172e751a5af467b5480bfaec80d
+  arguments: ab903a9b48126fc7d7ba051366b0a6930ee6a123f58595ed2a214dc7909d01c2
+  tags: b73d11ff7e3e93363bca61e91a45307133caa0d581dc8affb6eb1207392a76f8
+  returns: a63e8c00682e6127417ab1fb9f2fbcfdfbd1f6098f2e6fdd6519f02c98a873b9
+  returns_jq: 8758625a55b7144a5ae09b54f30ab382c2ab269da386b0e4f841ee1f685d74ba
+  example: 1dd04b173c0bb64e381b0f848b6084ed1b233aa9c8aeabafa3c0a1c2a3c8ab37
+  errors: 8432817f88da3f91b40e01874923e060923f4c8a5cef0e9c7755a36e7ed0c781
+  notes: d7a8845bfacae24bbfc2cf419681ba1696b473cd4ed1993be092ca11aed9828a
+  provenance: f7e018bad801e19756cc957eb1fa76691c430ef121ce17d100699dad4c281864
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:pane
+- type.command.reference
+- workspace.desk.atoms.herdr

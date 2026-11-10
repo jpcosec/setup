@@ -1,0 +1,22 @@
+name: bunwv
+path: external-resources/bunwv.md
+source_hash: 72e06402b7598682892bd426beadf7fb94576dbb4a77977e6180cb2fce337350
+content_hash: 128322aa70c17f303f9e365d3f80cd515689a4b69a6468c6990cdf83328f1345
+field_hashes:
+  name: 92540ce9ed6ff7a2226e2689f23ac042e1bf7bee599d9498befe459833af87c3
+  summary: 99490ac52abdf1862a852f49d0a56e8ae69d868558c7b2c77e22f0155f22d6a9
+  page: 9f48422c7b5c265b2834c49b36ad6eb31f226c18031130492da3a6eda85af7ec
+  usage: b35b98238be0f48cc41401452ca59ff1d41f293d1e7870bc43387ae33d3b30d1
+  tags: 7fb515565d8e4308010cb9470f62d3fffe120f6b2c89811673c029847cab5aab
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: 56ea2c75a8ba3175f1b2df4eb77ca1fc9102424a9633e6a4816b04db091f9a36
+  status_notes: 08cf8b19851c2e6f951a40395fb9ae1bebc6a5e1aefbdf6431fee2b4c06ed09e
+  issues_log: a86c458ff62fbc10b60d5f4b9ba27548a55e4970d8f643e4ff5e58cef48a2870
+semantic_tags:
+- layer:cli
+- representation.markdown
+- source.document.markdown
+- system:bunwv
+- topic:browser-automation
+- type.external.resource
+- workspace.external-resources

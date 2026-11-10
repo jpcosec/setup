@@ -1,0 +1,18 @@
+name: repo-matrix
+path: desk/registry/repo-matrix.md
+source_hash: 9fe28d517d3eec4f9154b10bd765ffcfd13ceb3493e1a8a3e19645348e93773b
+content_hash: 4a58d79a6f945ad940335bb2ae814a92ec264e53bad5b2637b5c2e1de5a4e0ca
+field_hashes:
+  name: 93e9c75c5ce4a4f23091fc393d13802db72aec3270baba60f9b4389a377d9aa7
+  id: 93e9c75c5ce4a4f23091fc393d13802db72aec3270baba60f9b4389a377d9aa7
+  path: 3c1fcf42945d7daeb534e53c40ef445b48e3707597a3842679f26ce9dccbac15
+  status: db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93
+  description: 608f42065a822dfc30722ffbec7ef9ef0cfe72569f03c7dd664ecfd2acff1e7e
+  tags: 7d48951aab4917af9d18a9dd0cb25fc3e1c1f5d37ceb67c9e676d47b74d4b91e
+semantic_tags:
+- layer:core
+- owner:jp
+- representation.markdown
+- source.document.markdown
+- type.desk.repository
+- workspace.desk.registry

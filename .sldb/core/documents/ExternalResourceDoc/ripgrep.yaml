@@ -1,0 +1,21 @@
+name: ripgrep
+path: external-resources/ripgrep.md
+source_hash: 5709d6aa3bca68a8968d5134c6ed82b1040cf3e2eb70052e7e10982b232161f0
+content_hash: fb8e4ec86218a6aa78630bf298e2519f4c4ddf403c5f11d95abf74bf9a2dced1
+field_hashes:
+  name: 60b6d4b1fa88b5dda8bacd5e19c67afa07820cb4d179d7e89cb5757444767d7d
+  summary: eeaee70b501e8f9e8e1da4d5debdeb0aa644bb62985df633b660baa4d99cd01b
+  page: 8cdc45b33f637ce892b91746c548b614d041f93dbafaf3d8302d535f889ae22a
+  usage: 694e29b9939f4bfd24c13ec68f3ec02f970cc00fa6d83ea8ddbf55917f01ee4d
+  tags: 0c6194b8668dec69e42751392fa8b6aead62bec09829fbb599464fa88024d3ea
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: 2758432f051621b3b54f9957b512ac3a440b2c6cef14394c13e8bb59434aa8ad
+  status_notes: 4b6694a517b76a143f5ebd20885d2e7966e2863ead2e03754ed64bfcfd95d31a
+semantic_tags:
+- layer:cli
+- representation.markdown
+- source.document.markdown
+- system:ripgrep
+- topic:search
+- type.external.resource
+- workspace.external-resources

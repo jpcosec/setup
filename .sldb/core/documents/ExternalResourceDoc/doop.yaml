@@ -1,0 +1,19 @@
+name: doop
+path: external-resources/doop.md
+source_hash: 481fdb5b616128cf7b21b3f8075a10e9fd3143003e6bef97f2129889d9787570
+content_hash: eb012c45eccedc897a6f2fb35b589a72f04b6c2baef2fe05622ba8e05399ee8a
+field_hashes:
+  name: da79b6dd80611dad7d1653d2545b62ad4c2251e51ecefa1c2f6f5d177ee0d039
+  summary: aa0051d3572078f65ee04e4fb85686d57cb132bd2e66e9d332586c2690c2690d
+  page: 8170c518222af00e664881956b25f775142d465ecd0edec4cfefed6b5b20d6ee
+  usage: 833b47a80db8d8c07dd9768f7a1eef3c37debf2a98d58ec01a8697ac7efc3de9
+  tags: ad287befc53e10cff40b32cffe602fb99b43360108061109ea53544d970efff6
+  installed: fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa
+semantic_tags:
+- layer:cli
+- representation.markdown
+- source.document.markdown
+- system:doop
+- topic:static-analysis
+- type.external.resource
+- workspace.external-resources

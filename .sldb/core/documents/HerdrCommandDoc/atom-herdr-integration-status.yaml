@@ -1,0 +1,25 @@
+name: atom-herdr-integration-status
+path: desk/atoms/herdr/atom-herdr-integration-status.md
+source_hash: 23dcfd06a59cb183cf9bebf7c7ce8a7cf7e3e8b26bec8b3bdddcb4ac93c591a6
+content_hash: 6307f310bf30a8b9ce0d7b123cb3157b2fc28af7cfe3d1aeb342ef20b40aff82
+field_hashes:
+  id: 52ff794be651add5a2f6069291edfdd2142da8d918acde5da6d4232c6b777979
+  command_path: 86cb6d3102083e311bb12478dc3f7471f65974c0654b7b2d87f6150bd9799bfb
+  command_group: f2860eb54ca77635af70dd0361ee5450c2a482fc6341d958450d8d7f9054d0de
+  synopsis: 24e9d3c91a4e60eb8d6525cbf509869ecfba693b7bb75b39f728deb7d594b488
+  syntax: b4ed3de5bb823c462cf5e117fc7ce5d1fc51f5fa2a9540b3fe3c3523a1c5a956
+  arguments: 4bdfdea7fd7ac00a91218a772b374b6102c3c11425ca45e65fd429776731aee5
+  tags: af4c8febd91790d03e87756b6dc7cf382c0a9ecbd243885f1d6b74da9b2f2a8d
+  returns: 6a7c2ff4e24105ca881be53cbb346428b324a755cd59825816b5cd984ab6f2a7
+  example: 6a592c6f74a02c20c1bd2a4096ac41485bf066f8e40138fe7e6dc2467b7b4f51
+  errors: 43a3d2c499a5d191a6b2210e1371d9af101d7645f7a6bf8632831fdfa6a355e6
+  notes: 9fa4a9c8498d0b96d26579b48f3724e249f6e615a65d22ab1afffae9c3fe0e7c
+  provenance: 5cd6d2421b66d2b3fec6bd848b2a1da78e2705894106cc318d1f7c3467ef7c52
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:integration
+- type.command.reference
+- workspace.desk.atoms.herdr

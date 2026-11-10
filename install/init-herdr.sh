@@ -1,22 +1,26 @@
 #!/usr/bin/env bash
+# Initialize (or reuse) this desk's Herdr Space.
+#
+# The layout and the agent panes are owned by DeskOps: `deskops runtime init`
+# reads desk/config.json and the desk documents, starts the Herdr server when
+# needed, and refuses to duplicate an existing Space. This script only pins the
+# repository root and the Herdr executable.
 set -euo pipefail
 
 SETUP_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+DESKOPS_BIN="${DESKOPS_BIN:-deskops}"
 HERDR_BIN="${HERDR_BIN:-herdr}"
 
-if ! command -v "$HERDR_BIN" >/dev/null 2>&1; then
-  printf '%s\n' "Herdr not found on PATH. Install it first: https://herdr.dev/docs/install/" >&2
+if ! command -v "$DESKOPS_BIN" >/dev/null 2>&1; then
+  printf 'deskops not found on PATH (looked for %s).\n' "$DESKOPS_BIN" >&2
+  printf 'Install the DeskOps tool first, or set DESKOPS_BIN.\n' >&2
   exit 1
 fi
 
-server_status="$("$HERDR_BIN" status server --json 2>&1 || true)"
-if [[ "$server_status" != *'"running":true'* ]]; then
-  nohup setsid "$HERDR_BIN" server >"${TMPDIR:-/tmp}/deskops-herdr-server.log" 2>&1 </dev/null &
-  for _ in {1..30}; do
-    server_status="$("$HERDR_BIN" status server --json 2>&1 || true)"
-    [[ "$server_status" == *'"running":true'* ]] && break
-    sleep 0.2
-  done
+if ! command -v "$HERDR_BIN" >/dev/null 2>&1; then
+  printf 'Herdr not found on PATH (looked for %s).\n' "$HERDR_BIN" >&2
+  printf 'Install it first: https://herdr.dev/docs/install/\n' >&2
+  exit 1
 fi
 
-exec python3 "$SETUP_ROOT/herdr/init_opsys.py" "$@"
+exec "$DESKOPS_BIN" runtime init --root "$SETUP_ROOT" --herdr "$HERDR_BIN" "$@"

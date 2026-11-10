@@ -1,0 +1,26 @@
+name: atom-herdr-pane-split
+path: desk/atoms/herdr/atom-herdr-pane-split.md
+source_hash: 09ac7f0779c208105ee89976dff58b13aefbe791879eebb69d508a7fc214067d
+content_hash: 8655c8806d34dc5ae611863a2f1fc98ad947ab75e2ec45e6e82535dca4c65868
+field_hashes:
+  id: ceaf7393b785aa9366a75e71dbda968711c76269c124883e0fccb40459da0a56
+  command_path: f36122acb32bfcd8c9206d09a01fba338b7ea57769d126c6e88b92bb7e1e7df3
+  command_group: b09dcc9daea96f63af6a705986e8fe3698bc0191cdbc52e87e3ac52afef3145d
+  synopsis: 85c35095887c36ff97fa5ac69f32e80e55cb2de82ea120a5b9d5980025b3bdd5
+  syntax: 47466d95e747697598957a04a51fdf90fce87b6774c8309df5e883ceac83902a
+  arguments: d3d3fca177ce59b36ff0122291610497231a303358a76453c5aab260ffeafbf3
+  tags: b73d11ff7e3e93363bca61e91a45307133caa0d581dc8affb6eb1207392a76f8
+  returns: 4b55341568c0a74256e74b76c66e513f2fbda80f34eb84b963b1600a0685df34
+  returns_jq: b1a73067e8d18dca9d8cb3a7097172dc7f4866840909bbce806a19457194f01e
+  example: f99ecc946e6461f4003530158b81c3436c34cab7cb2999109ead40a5db91a7e9
+  errors: 0b7a18398d869bca0c733ffab1f42f842794286877bf67cffa4fde6ea16107e1
+  notes: 023edc77127f104f10d4968370f525c93f264397da3c0286c08d5be9ed478c83
+  provenance: 335cf729f090239c701c1c44a7df16176e20a2fba70104d6594e4ad64c685801
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:pane
+- type.command.reference
+- workspace.desk.atoms.herdr

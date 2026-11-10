@@ -1,5 +1,8 @@
 # Machine-local and generated state
-.sldb/
+# The SLDB store is versioned whole (`.sldb/store.yaml` + `.sldb/core/`); its
+# derived cache and the old runtime layout are not.
+.sldb_cache/
+.sldb/runtime/
 .deskops.log
 .tmp/
 

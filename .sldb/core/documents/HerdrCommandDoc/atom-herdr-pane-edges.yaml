@@ -1,0 +1,26 @@
+name: atom-herdr-pane-edges
+path: desk/atoms/herdr/atom-herdr-pane-edges.md
+source_hash: 1b273b0d546af14b6e50e37f03b0461ff17c3dabb9ed6345a40b78f237189c1e
+content_hash: 0158c3345a1514fe01ff42debdbb4528faa9eb8987ab337785d7b7db7d3ee8a3
+field_hashes:
+  id: 98810edaaaab099e8b4f5b3e391a97b2bef16dbf8e8a3c06fb9b6ea5ebe934d2
+  command_path: 4e67a6b01585004019b25b1a0a12b9eceecc764d662aaa44a71ba257ded9a776
+  command_group: b09dcc9daea96f63af6a705986e8fe3698bc0191cdbc52e87e3ac52afef3145d
+  synopsis: 5bf46bd8a66ad6e9249ceb695dcd536a81b2237389db01cd4584c95fdd2a9dbd
+  syntax: 15cf38ebe83e216f89c2e1078502c457e055b110622c1b02eb8473cbf1368ddf
+  arguments: eb467964d6d8c2464eb96cf8551cf355fbb81a6b2485de32d81e93d540a4ccdc
+  tags: b73d11ff7e3e93363bca61e91a45307133caa0d581dc8affb6eb1207392a76f8
+  returns: ed017ef403bf4b57f605e7d4c34dcceae1d426dc2c15cf4afd522aa61ae20704
+  returns_jq: 855b8442a3d5d211dea6719afd93cfae4a7a26ccc5211c6c3656b89842a679f7
+  example: 08d1b77782a1a2d7ca7f9c79a0055215130f119869e407282813ce56b4770c5a
+  errors: a207faa3b09a4aced086105e31fbd7759e85a5e853e9b92c85514c2fa3b0035b
+  notes: a515cda39b3c9cd18ed2d16b206d5f77462474c9be26d2b5f9700b77851a9849
+  provenance: 6300ba1bd2187264e0c5355c782a11bed2e0a10b3f2781cac9f91f4f3ca13402
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:pane
+- type.command.reference
+- workspace.desk.atoms.herdr

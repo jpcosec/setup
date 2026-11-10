@@ -1,0 +1,22 @@
+name: claude-code
+path: external-resources/claude-code.md
+source_hash: 90de493efd67b385af795c3be9c26640ab62fe13d9ae0aa4e893cc079fa8f019
+content_hash: 2fb65538b94237920a9759f36c8c34c2b615e756195276b2ff458f806c37e752
+field_hashes:
+  name: aaecb2e360d74c9854a7d510dc4ae2d7d8430e6a5aaf0fe0a454fca97393d1d8
+  summary: 227bd46adfc2080d8373e2d201b647f0cb01a343826dc1c476ba60d264c6aa2d
+  page: 0de59c0aebe1fe8ba3aa31268a856df14f010370a6839eeff0ff8856a728637f
+  usage: 5c890b5dff27153bbbf612214d983a112ffa81abbc997e8aa7b7086916c754d4
+  tags: 804df7635f24464b7f075ac134eed996300bcf255b5430213360cdc00a8c44a3
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: 55658f7f645534f4d334c19ecf988ab839927b36d1f1e456ebcfb27fed9dfd93
+  status_notes: 500df6bd82e3e928b4922ef054fea4a2d0ec2a90e60d85b4f25d553cd2d7dc6f
+  issues_log: 5f72a7652c877128ca7a24ef7636db5d462a1e282a17dd3ffa8c7477174c0790
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:claude-code
+- topic:agent-cli
+- type.external.resource
+- workspace.external-resources

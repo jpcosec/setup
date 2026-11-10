@@ -1,0 +1,18 @@
+name: repo-kimun
+path: desk/registry/repo-kimun.md
+source_hash: e53853283a7ff2a02861ee5f59a4b9dfa9c3c2b4919a0c56dbf343eb6b93d0e1
+content_hash: 034f33a8f3b2a4404df3ab47fd19be5911a7c7da4148cf1a64634e6644c82dcf
+field_hashes:
+  name: 35d53354ac301d8fb5ae94f2c3b19cc261a42cc09f6ee6b7a60b5c686b776d77
+  id: 35d53354ac301d8fb5ae94f2c3b19cc261a42cc09f6ee6b7a60b5c686b776d77
+  path: 191f5f0fc735fce82a842a0a9cee22af54d06f4b27f8a85b1378cf75b04b3613
+  status: db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93
+  description: 796aeeb8303d5b0f1c824ed7ecc9a9cccb461e9d885425d7b4eca8dad19eabe7
+  tags: ff87bf32566e390c07a7397972e9d2082cff010804f8fca2924855f05d0eb32d
+semantic_tags:
+- layer:tool
+- owner:jp
+- representation.markdown
+- source.document.markdown
+- type.desk.repository
+- workspace.desk.registry

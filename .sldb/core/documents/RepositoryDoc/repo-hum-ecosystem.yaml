@@ -1,0 +1,18 @@
+name: repo-hum-ecosystem
+path: desk/registry/repo-hum-ecosystem.md
+source_hash: f59ccb39ed315916050f9403e14c7daf07d86ec2a6f33e4edfaaf0f8ad80be6a
+content_hash: 357f4d9b0a89545826328dbd748c344eea99e265a89d24e1b24fedf5a65e042b
+field_hashes:
+  name: 35472362abb8f08a528647fc1440c928af4647768f7c04293a0a381a6d6d0031
+  id: 35472362abb8f08a528647fc1440c928af4647768f7c04293a0a381a6d6d0031
+  path: 74b4acc1dfa37768747cf9778b73c40f458a548a4fd10d8fb59516c808957dab
+  status: db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93
+  description: a3eff5811f81a1d8529e24d36dd053995c64f2f14c8c095c0e7fecac8d315bfb
+  tags: 3c284b25ffcb86221216546ad7787f30ebc36ad35fc6ff5322055f072745ea6f
+semantic_tags:
+- layer:ecosystem
+- owner:jp
+- representation.markdown
+- source.document.markdown
+- type.desk.repository
+- workspace.desk.registry

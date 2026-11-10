@@ -1,0 +1,25 @@
+name: atom-herdr-machine-disable
+path: desk/atoms/herdr/atom-herdr-machine-disable.md
+source_hash: 6359440dddc7fbf6695ade6a26547785fe15620eb17a4bb87a8fc1130afcf1c9
+content_hash: bee94377586ccb122808e962093d2e712fb338e88e18164004664fb49a04c251
+field_hashes:
+  id: aa3a761bece965ced4253e51d0c84c64074490383eacd73539f5433542f4460d
+  command_path: f66d10a59cfa44159f139fbeeecb9ba4c9d040e534d49d50f366b01da0ab03e7
+  command_group: b9ec1503b2a417e9d1f77a8901fce3229eec7fbb4ee2aab8dfa4479ecaafbb0d
+  synopsis: cb0c26af9b40c75d152e58a6594698ebf2710dfc40c481e52851a91ee1ab4054
+  syntax: 294c940525ebac675bca03b9bd6be6a3bee33133df8652d0953dcecf8646af60
+  arguments: 6693e9df8a045fa056886add989471f42b81fa911f5667d88bf9f0da9a881baa
+  tags: 5df3505a8e6b8bf5ddcd4cc20a1b8f9a5b95052d191a44f6dcc5740e5a1c2dae
+  returns: 3831cc17cb0566620ab9e0b7495e14a9017f154440912f8d403fa8980989bf0f
+  example: 498f58599ee7f74bae498bf0f7b6b284d7f05913f5b2ca8278a9ee666a04a302
+  errors: adcf3fa77b5c5b029938fbfc244440611e8d4d1a1a4a96ae2aab18ba06faec73
+  notes: 270a0c7b6d10c9722403e3ab8f555408c2f5b0cfe53462758124af193806d766
+  provenance: c645ce807ec6e6aec33c159495a8fc9f1ddc03042f1268c83750184c977a6fe7
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:machine
+- type.command.reference
+- workspace.desk.atoms.herdr

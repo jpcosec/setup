@@ -1,0 +1,18 @@
+name: repo-gemini-test
+path: desk/registry/repo-gemini-test.md
+source_hash: 848a1ddb3571676f7cc556ff35e0f58e23d9ec428db59e22a26a010c6d3a4fe9
+content_hash: bea93a0c8761e72fbbca513857f9d07b6488c73cc13339fb1a5c852844bb7483
+field_hashes:
+  name: f8eba684f0fa33a9b951da2e7a3b9ce37f4ea0bc5c8889afce3bb319f0b304ae
+  id: f8eba684f0fa33a9b951da2e7a3b9ce37f4ea0bc5c8889afce3bb319f0b304ae
+  path: 751fa26bf9d369625053eb5f7dbb5980726be382a5a4d733cc2f79657b415df6
+  status: db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93
+  description: 56e9dd37d8f3398a7d86e9f57cebe963d6bf656bd122839a1296d8961a8132ec
+  tags: 3467f4852a4b1912157a21f207904365edc5597b54f105ef41af4522c04cd8f3
+semantic_tags:
+- layer:app
+- owner:jp
+- representation.markdown
+- source.document.markdown
+- type.desk.repository
+- workspace.desk.registry

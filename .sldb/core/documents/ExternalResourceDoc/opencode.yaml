@@ -1,0 +1,22 @@
+name: opencode
+path: external-resources/opencode.md
+source_hash: 3ab23fd9075e955123343504d642b539ca54b0813cef30556a68222a222fe062
+content_hash: e4f1fc7bc4d3af6c802ce869d0d7507a0bd14ef8c11552fbf1913dff32f40c5f
+field_hashes:
+  name: 372662df1b70ffe8d0435e7103fce3b1417a95391d745160fd7ae8379f5d2ebb
+  summary: 7da579642d8b0abc7a5ac375207a3da8bd0682d2c00b62805ec10b01e37defa3
+  page: 45907c239514fd3a499c3f954afbe622cc3982e1fc8b328919535a3df0b4acaf
+  usage: ef159c73a64a57799b39830a231765f070118a82e6479630fa1557cce0f4eb05
+  tags: 15b6d6651086e953544068b2f29254914696c7c48214a4b94bef20102829c8f2
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: 33dfb7639d96eaf1ffc0e7d56000db91921b1eb2265e01c9e35dd81cd59cd458
+  status_notes: ff59786a247f8cfa4a05756a4d08dc96607e303843335c16dfc2444da9424207
+  issues_log: b19f3abf61a4e11ae988b04ae59fdff449f812ce05fe99471461f91a43669f8e
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:opencode
+- topic:agent-cli
+- type.external.resource
+- workspace.external-resources

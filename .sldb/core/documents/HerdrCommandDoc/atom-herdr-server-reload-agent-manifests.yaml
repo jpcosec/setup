@@ -1,0 +1,25 @@
+name: atom-herdr-server-reload-agent-manifests
+path: desk/atoms/herdr/atom-herdr-server-reload-agent-manifests.md
+source_hash: d07ad1750e7bb04822e802021126f0f2b7743784762c94c8b5a52208933f445e
+content_hash: 6bcb92fa2ad1f7328f083f122010fbc9491c42e9e1aa78f9b080bf33a7e48cb9
+field_hashes:
+  id: 6bb9b6af7f3b88c69fe98ae67ae1636384e7bc61fefb079ca9270b24b3786c25
+  command_path: 8c8221465614ca60e56cb21a315dc9e38df633b230cb0f3042b8b86e32d19e6a
+  command_group: c0f0ad2c21d3bbd26199e6c3df4caf0fa1dd4277c0a3f2fa1b82d06e3d993bb4
+  synopsis: cceb729697748e36ec5d0cb7ee75e8b534490f553f5acfbb3d8e5281c72197f3
+  syntax: 8c8221465614ca60e56cb21a315dc9e38df633b230cb0f3042b8b86e32d19e6a
+  arguments: 12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126
+  tags: 02f9117fa4965970ae40ed310ef2ba45a0df85e13dc93d2ba18e7667afe416c2
+  returns: 744d4b2adf8954944ddb320b1a9d979eb86357b6e17e523cd0eda4f38c79f1c1
+  example: 5058a2a666fa69dd72213fde4f0901306d5b08f60cf7e61941fb3c002dae23a9
+  errors: 17c4c31a19b22ec4a40174ad3deb1a530b9b13487cc84935fc72aaace411476a
+  notes: 1d00842f1a7096febb771f0543b7dbe0d2456b4d5576118baf4bf18c90bcbec6
+  provenance: a0d452248a010a82bb277463f4913e324c5abd395db62672d3b59b33cbf4716b
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:server
+- type.command.reference
+- workspace.desk.atoms.herdr

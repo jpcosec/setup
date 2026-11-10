@@ -1,0 +1,19 @@
+name: atom-any-repo-can-declare-structured-doc-models
+path: desk/atoms/atom-any-repo-can-declare-structured-doc-models.md
+source_hash: 75cea6a3214a79e6e46830b90c7a70975c061dfb17552e123d26cc6404e06168
+content_hash: 513dd8b180b519f5cd57848b52c663e8097fe0664fad6d153fecf64b8090f262
+field_hashes:
+  id: 496c1cd5a36b8c30de9c62775e51bc4f0100ef11316835f51dfc936b5540142a
+  title: d8b613b1cebd988a800430d2a2718b32db598b7ae6110148c69478e080b7d230
+  five_wh_one_plus: 5cada7d158df7d5d2f211af6f0f652e095e9f6ed1f2f2da0bd61ecab7e8ee74f
+  answer: 4c870241343b0475fdef65f2118b04be7825eb55b2ce5c904c7b102546a54031
+  tags: 06b7a5488a13d86ceda3588f6e8e24fa53f9bd7059ebea7bb12693288b6b6824
+semantic_tags:
+- layer:document-model
+- representation.markdown
+- source.document.markdown
+- system:setup
+- system:sldb
+- topic:structurednldoc
+- type.knowledge.atom
+- workspace.desk.atoms

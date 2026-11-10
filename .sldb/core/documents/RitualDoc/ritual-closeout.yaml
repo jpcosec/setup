@@ -1,0 +1,25 @@
+name: ritual-closeout
+path: desk/rituals/closeout.md
+source_hash: e8edb365a315ec709169fe72c8b710eb4a66710e517037e6a68bf5eddbb1a8b6
+content_hash: 8b864a4e78c0f9dfadd26cdd798e8c373b35d61e297b011b34823d73d2353e0a
+field_hashes:
+  title: e5944a27e25a075a89d5a611a843a2951ecd7cd9626a3bad93ca7e9b75440346
+  id: 71574bcab867d8a2e20830806268bc698b67c239b762fe065d282e362267e872
+  status: 12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126
+  summary: 12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126
+  tags: 26f66ebae91f717518f0d0c6585e99f1cbd539bcb3504598ddeb732dec3a0af9
+  current_node: 12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126
+  history: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+  purpose: 37a43da40ebf03851f80df0b1e59c75517884297b4dced9f81b5e95737d2a3e3
+  trigger: 12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126
+  preconditions: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+  steps: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+  validation: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+  failure_modes: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+  completion: 12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126
+semantic_tags:
+- representation.markdown
+- source.document.markdown
+- type.workflow.ritual
+- workspace.desk
+- workspace:desk

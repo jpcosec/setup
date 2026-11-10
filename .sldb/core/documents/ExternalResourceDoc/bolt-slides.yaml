@@ -1,0 +1,19 @@
+name: bolt-slides
+path: external-resources/bolt-slides.md
+source_hash: 3353b3bf1562a4e38c17eb9af44848f03026566ac08d346dd4dbc852924df3aa
+content_hash: 9dcc44b3e72ceee02066f8205244c90d00905494d53755d8b9c62fea5decde96
+field_hashes:
+  name: e8bb960c3f8df3501763cda7888d61cad4119a1a6192428c2ac56c463f0130ce
+  summary: 4cacfc2fabbce3b6fdaa8f0d482573e02e0f07c646b1c0ffd68506f7d95e8669
+  page: e5afb57571e95111e8deda79f07e3c2b2c28c4b6030a434b1144115f7e22bd6b
+  usage: a90a8d88fa632260f7ebc264a84a073387eb38a3d9bae7d215f713fad3458c48
+  tags: 8edf1994d58afb4f807dadbb6f6bab6df2980f9576fd5954025a23fc8cb58dbe
+  installed: fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa
+semantic_tags:
+- layer:agent-skills
+- representation.markdown
+- source.document.markdown
+- system:bolt-slides
+- topic:visual-design
+- type.external.resource
+- workspace.external-resources

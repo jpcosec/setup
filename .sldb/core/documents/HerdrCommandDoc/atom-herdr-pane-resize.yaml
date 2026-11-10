@@ -1,0 +1,26 @@
+name: atom-herdr-pane-resize
+path: desk/atoms/herdr/atom-herdr-pane-resize.md
+source_hash: fe046507e9a7ff211e3bf26aea1e670265e4faf75792a08e22f04b15938cccf2
+content_hash: c155b4505be37af5242ce83e2132d56bbaf5eb5284c72c2bfe0398ddad1836b5
+field_hashes:
+  id: 751a89392f5fe5e6f218308cc152b01dbf2daa5aa22dd72164fff315675a0ac9
+  command_path: 05bee96886c752ee6550da4cd73a922e2c8daa72caa2f8405215ded774483526
+  command_group: b09dcc9daea96f63af6a705986e8fe3698bc0191cdbc52e87e3ac52afef3145d
+  synopsis: 004c276c2df66c91f5e0b4a3b29fc281ce499cf0c0a39e0192d1c95b2b413045
+  syntax: 64f9c70033b2bae5ea8e690650f8c58f7427a657f8d6e66b5fdd78bfc3894c0a
+  arguments: 621b7129a6a8429eb37bbf5959a9c95ab70144bccc2207ff77600edefdae0f94
+  tags: b73d11ff7e3e93363bca61e91a45307133caa0d581dc8affb6eb1207392a76f8
+  returns: bf1c5e50075079ad8d8decca16f947b2879c45966fbe6269f2f4836681a67f1e
+  returns_jq: 62e9b634f0450b94bc70b5346f4095be558f2a9bfe85e354583e84c9129409e8
+  example: 67dfde18ac2d9f96cec970b868e39273a8f31a7e485f7b706ff1bd58d797d785
+  errors: 95e3a9e4da212f3ba1b2bf9387b4689ca448c3d543f16f49f78061620afa0275
+  notes: 9def830bd68f961efd324890b291a00e98455e89d1d0c195574176701ed5f8a5
+  provenance: e7590780375b3750f20fcc0f4f3bbffe204209da483d55caf573ad430b452687
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:pane
+- type.command.reference
+- workspace.desk.atoms.herdr

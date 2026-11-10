@@ -1,0 +1,26 @@
+name: atom-herdr-tab-create
+path: desk/atoms/herdr/atom-herdr-tab-create.md
+source_hash: 667fdb083b91a58af24216a5eeb1c239339903df9d8f3a2f3fe3240db1985122
+content_hash: a9167f245bd382cf4231944bbd98517b539e2ccdbf60ee05c66fadfe91cd02ac
+field_hashes:
+  id: 78bbbde06e99ef8fc3c84102c3b607a1ca0a00105ebe61a4f1b1319d1be13d69
+  command_path: 2714dd8edadb4a52548dacd59cf3a7840edd40faa946d66c4f897d2a65a41e18
+  command_group: 6845cfa533c61a5eafa685e996c9ea37d2c6443cacedb28c3eed0156fcdbc488
+  synopsis: 3bb850b3048643d199930ee16e4da6002815ceae0082f9c27686a397e6846567
+  syntax: 05079c110725c17c660bd66f0b584d62c2c68f8b1af5ea7e816ae25a11ec54b7
+  arguments: f0f2b753fe8a79e2513fe4a3e7b419ab276c3e259abb7136c7c559758b4304f5
+  tags: dda564050cdf0cfebb0a428d61efa43f179e8efdcf14bbde17e1dd78ae3404d0
+  returns: 979b37d4d7fb4430c9cd066119e8ff5ccc2b1c3d1cf108621f1695a0308cc30d
+  returns_jq: a2f685e5f7739ecda219a9b792a8cd1b91978d6c2f940bfdc58e1457c837be6b
+  example: c067aef00b71727b2615c63341180946b9e0960c2cd7b55fcb301857afe01023
+  errors: 118b14d1f173f28623bc1b6c122eb1070032543ff89e8fc1e8944fff4de2a236
+  notes: dca1bea1ee6a0d30d0f914ba95ab09d79860e185ed359a741eb5da1df3d00160
+  provenance: 36c95637df5ede561dad4e246e5059c5f30a44cc4c6a4e8b6e0e8e28e2684ca1
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:tab
+- type.command.reference
+- workspace.desk.atoms.herdr

@@ -9,8 +9,9 @@ Versioned configuration for the local interactive workspace:
 - **Herdr**: external runtime for desks, panes, processes, and agents
 - **Opsys/DeskOps**: workflow and durable state
 
-Secrets, OAuth state, sessions, caches, and machine-local overrides stay outside
-this repository.
+Secrets, OAuth state, sessions, caches, and machine-local overrides are never
+committed. The machine-local `.env-collection/` does live under this directory,
+git-ignored: do not `git clean -fdx` or copy the tree without accounting for it.
 
 ## Runtime contract
 
@@ -20,9 +21,18 @@ the desired workspace layout without exposing Herdr pane IDs or process IDs.
 The workspace identity is durable in Opsys/SLDB; Herdr IDs are runtime
 references that may change after reconstruction.
 
+## Desk state
+
+The SLDB/DeskOps store is versioned whole: `.sldb/core/` is tracked, while the
+derived `.sldb/runtime/` and `.sldb_cache/` are git-ignored. Check the desk with:
+
+```bash
+deskops doctor
+```
+
 ## Tools installed
 
-Managed outside this repo but expected on PATH for daily use:
+Managed outside this repo; these are the expected locations:
 
 | Tool | Version | Location |
 |---|---|---|

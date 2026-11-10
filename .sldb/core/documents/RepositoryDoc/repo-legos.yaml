@@ -1,0 +1,18 @@
+name: repo-legos
+path: desk/registry/repo-legos.md
+source_hash: c043b7d25085ce511b8b91bc48c39c5d91c7f7165540801d8780fef33d111104
+content_hash: 5e186ee5c6baa9ce2a9b697f90483dfc92f21b157c3df97dd84740cace438ea2
+field_hashes:
+  name: 95494695511b274689b692594832ae9acfd3f0613cd18bad8f58cf9cff4c317a
+  id: 95494695511b274689b692594832ae9acfd3f0613cd18bad8f58cf9cff4c317a
+  path: 15f82dd353091b6b4d7a6c5c81f426bf12767636f5bcf5885cbee2640f1780bb
+  status: db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93
+  description: 09991d7ef95f44e03b0c24887d035f5f445bc2ff9940773c6fad819f167347da
+  tags: b93d2908aca5b988b3d5a9a51e80d00fec2d69fded9053355424f0ec535c68b7
+semantic_tags:
+- layer:runtime
+- owner:jp
+- representation.markdown
+- source.document.markdown
+- type.desk.repository
+- workspace.desk.registry

@@ -1,0 +1,21 @@
+name: sldb
+path: external-resources/sldb.md
+source_hash: 3893fe28f37e08d578404a5ad23b747ff92b41c6c3b99f6bf4b2120cd037a17b
+content_hash: 667bd517b90453fc09329572865d4090647f9d3e4254fdb1f635d034ac9cd6c0
+field_hashes:
+  name: 8721e79fc3ff0afd6e68cbeee0f62eba1a2c4badd7bde569b165ab9e1872d28a
+  summary: c0ea239d3f0ccf1db252540c1c912f1408259b5a35471227e1f4935a7b0b13b6
+  page: bc6cdd6b5ef1cb0510bcb78228b1b96392d0383b643729b503b75153f7e299a9
+  usage: ff84556102e503b27deb7374b08c64fd8ba62f00aaf1343846d39d0982593869
+  tags: 99d72ebb7be47fcb60d9b9d094b1fc578d31d571cd10857c02838b81faa0463d
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: 5e613b7b63a2bf0fd039f8335b260377ca72c17f6d2f5cbca702513465cad26e
+  status_notes: fa5ead1cc660aaf6ed6083ebef5febb6279b4ee5c4d420c2dca7ab123bebcbff
+semantic_tags:
+- layer:document-model
+- representation.markdown
+- source.document.markdown
+- system:sldb
+- topic:structured-docs
+- type.external.resource
+- workspace.external-resources

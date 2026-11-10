@@ -1,0 +1,16 @@
+name: BoardDoc
+model_ref: deskops.models:BoardDoc
+path: ''
+documents_index: .sldb/core/documents/BoardDoc.yaml
+sections_index: .sldb/runtime/sections/BoardDoc.yaml
+model_hash: 4d62d2eee529c59d2458e7816c63bca84693de6c1d389b4d6a96f6975bec80a7
+roster_hash: 2e31027487cdf5ecd8e5e92e074a9db49d4cd8c54c3e59ac2d05d1dc4145b999
+contract_hash: efc79456a8b75fb3ece9476ec5c84df977f7ab5a4491a40cfcb1398a12f085cc
+documents_count: 1
+version: 1
+canonical: false
+family: null
+semantics:
+- type.workflow.board
+- workspace.desk
+base_models: []

@@ -1,0 +1,26 @@
+name: atom-herdr-agent-wait
+path: desk/atoms/herdr/atom-herdr-agent-wait.md
+source_hash: 027e1b8585bbc46397a2615f1fb0795a2520b1afe4df88091964d2cc48ce5609
+content_hash: dc137301ab15c0965a12cb6c5ce02b3a6de3c6df935ed02316b100bbdd07d1bb
+field_hashes:
+  id: 068129d50387dd35af513136b7b289d5cb0ab79137f5dab2f73cf998f381a92c
+  command_path: bc32cc4f722116dc220961ef7b5e8f1e654c9c7543289ee8cf715e8c54d90da6
+  command_group: 7649b444a37e5ea51af536af65bdde29d549803a064bdd0707db6a00c9285673
+  synopsis: 2bbdbe5d88ec1a8d84a88e009affa7959ac7717c57ec214d378b39582fce7d16
+  syntax: 495bf872d9e09f64de2d2e66931b71c9a1cddc1b7fe152c309365d2042bf0514
+  arguments: 2e9ee4a340a380ff3e929b8e22137721fcbca7852a59c3665c1e472072bd62d7
+  tags: 3b6e3c75b7b5cb0468e1b6b61ebd4e1a071a300cec269ea18d13b9ffad3bbdb5
+  returns: d8078a7b71ad72fb6cc1b14532cd3b22eb8eea1535cc082d4eac4442101d8573
+  returns_jq: 91bf93c807343a2602c0b843d6a098fba45d41a38984b557fb189cba0fe15ac2
+  example: 1f1b6754d8b2b34e88533aa13eebc7aef57a5f47142577b9da53f2031d1d9880
+  errors: 67da9bca5398e4d7666e5d36ab01d5b605fc09f090977d1789f4820180e656ac
+  notes: 2021f2faa110af7eada9fdc479cbdc451fb2c725db2b77fe80ede976058c3562
+  provenance: dde97e5f9eac88964b0b2e6d6aed38c31cd0927d0c4da0e6a1d930ffa0a9d481
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:agent
+- type.command.reference
+- workspace.desk.atoms.herdr

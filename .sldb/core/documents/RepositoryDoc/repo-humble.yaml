@@ -1,0 +1,18 @@
+name: repo-humble
+path: desk/registry/repo-humble.md
+source_hash: 9a5f5cdb2071cc351483f47c400cc5571a1697a6dd05720988d6f48a3bd2493c
+content_hash: f5f5935bfbcc0103e67124b219abefcbd65a5bff5ff9736e2eb91f289f294117
+field_hashes:
+  name: fbcf5bf31ef7d12d99ce94eca83f72b99149cfc7138891ae5afab46286ec1523
+  id: fbcf5bf31ef7d12d99ce94eca83f72b99149cfc7138891ae5afab46286ec1523
+  path: a4e4ce7d8f4c7a866a40132b682e690e75a01194fe898e46500123d869a52f3a
+  status: 9ce8617ea39c62ea5fe4f75c1ed58b0e4962f3e502cd2ec6981044c9de6ce43e
+  description: 8ce256f0d6484b255cf916c0ca9062e6d1e6d56270206bd3b1a205b63efad306
+  tags: 3467f4852a4b1912157a21f207904365edc5597b54f105ef41af4522c04cd8f3
+semantic_tags:
+- layer:app
+- owner:jp
+- representation.markdown
+- source.document.markdown
+- type.desk.repository
+- workspace.desk.registry

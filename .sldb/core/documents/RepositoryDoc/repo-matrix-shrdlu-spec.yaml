@@ -1,0 +1,18 @@
+name: repo-matrix-shrdlu-spec
+path: desk/registry/repo-matrix-shrdlu-spec.md
+source_hash: 5210c41311cee98b3f66ef7085f2d4104233d3602bd33d64350f20a5e9d06c4e
+content_hash: c7a22aaea1bdb14630e78ab4d8754539aaf9a3ead81cf811536e65045416c3ae
+field_hashes:
+  name: 750251e836d1a68981c2e79e9c7280fe2abd8ded4f5e9a91affcecb3c0061ea1
+  id: 750251e836d1a68981c2e79e9c7280fe2abd8ded4f5e9a91affcecb3c0061ea1
+  path: 96154a03e3ea08740d62845bf1449c37c0adf7fdfbd0c35f8a2e8c618b69e4bf
+  status: db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93
+  description: 7132d59999efe8666d9c0d95db3bfb93647a1200209c50dfcc7d71e7eadca64a
+  tags: 7d48951aab4917af9d18a9dd0cb25fc3e1c1f5d37ceb67c9e676d47b74d4b91e
+semantic_tags:
+- layer:core
+- owner:jp
+- representation.markdown
+- source.document.markdown
+- type.desk.repository
+- workspace.desk.registry

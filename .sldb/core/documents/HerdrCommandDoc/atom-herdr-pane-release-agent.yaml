@@ -1,0 +1,25 @@
+name: atom-herdr-pane-release-agent
+path: desk/atoms/herdr/atom-herdr-pane-release-agent.md
+source_hash: d346e9371b5ab9ada994b2660764ebf98f0ce14f63b0d7f0ba873076ff5b3852
+content_hash: dfba46c81809d25fe51ce8049d46727345ac4c9cff09ed6644e8eb7823c08781
+field_hashes:
+  id: abef44e202ac20e3d359605fe94083e4e4d1bddec6387bf154d5af0bf713a4d8
+  command_path: d9ff57c42ca7ce9409e2b4fec847a24373e4a1e09d94c1caaf0062261ae3311e
+  command_group: b09dcc9daea96f63af6a705986e8fe3698bc0191cdbc52e87e3ac52afef3145d
+  synopsis: a7a8c033313f47c5e35ab0bcb2e6dc39841fa8a4a099057f3d7b2c144c95ee96
+  syntax: 300af4a98bd31bb08ca761512770d8a5e0dc8adb90b2f1917661d0e020062d22
+  arguments: 661a1e16c6c7dc4b4f87fc2c105b58584ea4a2894893c818b1fe99cafb75c0cf
+  tags: b73d11ff7e3e93363bca61e91a45307133caa0d581dc8affb6eb1207392a76f8
+  returns: 30724099f37112621417614c309589cf6b4a6478aae2b6e7633eff217ca95bde
+  example: cd19caa9d96f8f0a90783c3d1c171ee2a8f70c62d87f7814a0cec8219a2af05b
+  errors: ffadd2e2366fce341257d74f5561eb1d8caacca6b52976889811bcc6e32dd77d
+  notes: 86f5a9c67bf538c45d268ffa066077fba217f258c162e7b9c83112737a3d75a0
+  provenance: 25f8fedaa36d4ad405a4414e2b1d18e72598cc690249fa3f3d2dde7f53e9764a
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:pane
+- type.command.reference
+- workspace.desk.atoms.herdr

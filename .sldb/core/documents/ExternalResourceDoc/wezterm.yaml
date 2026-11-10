@@ -1,0 +1,22 @@
+name: wezterm
+path: external-resources/wezterm.md
+source_hash: a4df4d498a0755c419a8ab303aa445f59332992e2227dcca7fa836f49397e494
+content_hash: 0802bf524068ce6dd3172704ddf7df3b8b843a8efae5708bda37f070c0ca0060
+field_hashes:
+  name: 2757362b603bfdcf46f8b6726de1b77bd1f7520fb5120ab0a761eee5875a4a88
+  summary: 4e28aa4634de8f6f3dba7b6d31fbbc9d771025604952788bf74362fc63ecf2ad
+  page: 0fd4765536467f1342ae450d1898be8c401378b3fd0b4a413606433d9ccb8d61
+  usage: 5744e1ebb217e6aeaa619b2299af00ab5b862378fcbfc2f09e28903a41734f1b
+  tags: f90fda5f268e80a20691bdd5f2008991df59178fe1cc8145e65595f1fc2c6cb0
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: c49e8ab0385a6b1bff02763c8028f1434bdee04a712b790c3c9b9c8fe4f7c7f8
+  status_notes: e25b84d4f8cc816ddb23dd7821e369a3aafa8e9b73adef260030e2a176bc6990
+  issues_log: 8863bd2d061b6f3d47d2d3e2b3a71442005e6b1a2a17fb205b1c1ab327350212
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:wezterm
+- topic:terminal
+- type.external.resource
+- workspace.external-resources

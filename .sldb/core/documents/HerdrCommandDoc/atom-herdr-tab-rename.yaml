@@ -1,0 +1,25 @@
+name: atom-herdr-tab-rename
+path: desk/atoms/herdr/atom-herdr-tab-rename.md
+source_hash: b8c1bd8a96efc0fe9c4fb64fc9fda2bc3f61e5246e5c0f29e48e58e8d58d7105
+content_hash: e830f4b1d580089f7016aff88eb97bdd6aeb0e47d9b7d940741a796a9162e4ea
+field_hashes:
+  id: 0a51a1ca4984e98235a02d411974b4847f85c8efd61a727495f1bb04553ca74e
+  command_path: 433377a75581aa397c8594c964772912c55cf0cbd44594cbd21a90f7eaf4911f
+  command_group: 6845cfa533c61a5eafa685e996c9ea37d2c6443cacedb28c3eed0156fcdbc488
+  synopsis: d084fa1b367cd4a769d4a82d828a8eedbbcde80d94caf1a254bf05b43be36cbe
+  syntax: 859215efb96fe0e435636d0577a6a6db4c489adad1032ad5e6976116c9e0101a
+  arguments: 2215f07b74b018bdfa5f15573b3f46ad8d2e1a685e14971d85512116d3a82229
+  tags: dda564050cdf0cfebb0a428d61efa43f179e8efdcf14bbde17e1dd78ae3404d0
+  returns: 10fe11867e691ac474b4ea320a4e2476c0d10437d9d3cd76152c250fd2df6fb5
+  example: ccb4f55d73d7826dd7272334a028497859ccd60e0eaa56e481899059f224f1d8
+  errors: 0f6d7f46a3f609d24851891b279c605ff14a85eaf171ca8d3038b01b22fdbcba
+  notes: 39ab72b54c785c7c6efbb4b0ebf178ae40ad969b2b08336fd1e003ed2d9cb564
+  provenance: c0e04f552264a1dd13dc444d65fb501fd6caf20c751685b7e8e9716f5c67a8a6
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:tab
+- type.command.reference
+- workspace.desk.atoms.herdr

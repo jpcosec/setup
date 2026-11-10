@@ -1,0 +1,18 @@
+name: repo-mepu
+path: desk/registry/repo-mepu.md
+source_hash: e2019ebd1a31899727375dbf198e677ba154b315d3dcc6c7e55c6478087d9358
+content_hash: 0ef5f02a629fa39175a4e4db360d57c0486516c255459933f867c4679060fe15
+field_hashes:
+  name: 37590103db2cfc509a52b076d454b334dbf3479fa536a00116b30d2d0a655433
+  id: 37590103db2cfc509a52b076d454b334dbf3479fa536a00116b30d2d0a655433
+  path: d498edabee7edc419d5e6c46442ece1c94452b332500cc43ce8b048db6f2db94
+  status: db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93
+  description: 1070deb361cc080199de74f380e65f3f23cd2e2977d39b22ff8afb45e5e2cc2c
+  tags: ff87bf32566e390c07a7397972e9d2082cff010804f8fca2924855f05d0eb32d
+semantic_tags:
+- layer:tool
+- owner:jp
+- representation.markdown
+- source.document.markdown
+- type.desk.repository
+- workspace.desk.registry

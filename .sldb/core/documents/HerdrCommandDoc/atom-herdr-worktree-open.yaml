@@ -1,0 +1,26 @@
+name: atom-herdr-worktree-open
+path: desk/atoms/herdr/atom-herdr-worktree-open.md
+source_hash: 3671bc553c745910b01dec307b406050115e3c18eb042cfe7d99e4b8169819aa
+content_hash: a545f562a87c65dc3fbc282e08bf9ca9e85e02dc046c9359d6fcb876597f5136
+field_hashes:
+  id: 102c2a67f07dd34a70ab1e86fa0d3af6cdd05384bf392f4d88d07fd4bc0747c0
+  command_path: bc3b3610de596ed081340af8eb6632c2d236bb06593f851bc438cec8bf8fecac
+  command_group: 132b6b0926a46cc84022ded57ab195c396ce722a9536bef148dce3a7f3dec851
+  synopsis: 86ad7c058da29af63dd3c89d19ce17dd700b1edb62cf6a9c1c63c7edff48e1d2
+  syntax: 4eeb9ba3dd4c4cf73d3abb829563d1bcee2d71f42aa919338ea3c4e894296622
+  arguments: e9918e0ab6b90e7e4901499551ffc4f838d7626c0fecec57d9cc28b2530a86d8
+  tags: 63c1210c6403700d87ca9c10107d1c57bd6635542f7c1ad037bf64842293c7f5
+  returns: 8ee7a310e0930cb010e5d73ca9854e35504560a7d32ed2c042157a5e79dd5018
+  returns_jq: 95c0a86ad5ba5ed4b04aacb4f682d207ab453d242c951e12761d08c4083e6158
+  example: 8f979ffccbb8cb214e6ed26216407d1cd56eafafec50ac71817b62071b6c5493
+  errors: b1a285ab28bd2ab7ad0be4dbd46e2e614d97ff9197f5d0964c12ca8bd7d3a771
+  notes: 8727558e3b53851d73f6f78ce07526a9178dbfc4496a7754454ee09bcf502fca
+  provenance: 2c36011fed1bcdd996a86efa89efeb0568c6fb389bc72882cd247530a7d8d14a
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:worktree
+- type.command.reference
+- workspace.desk.atoms.herdr

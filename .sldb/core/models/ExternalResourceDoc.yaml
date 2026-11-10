@@ -1,0 +1,16 @@
+name: ExternalResourceDoc
+model_ref: external-resources.models:ExternalResourceDoc
+path: external-resources/models.py
+documents_index: .sldb/core/documents/ExternalResourceDoc.yaml
+sections_index: .sldb/runtime/sections/ExternalResourceDoc.yaml
+model_hash: a8619941d867f36ef7a6156e5913d1b623b8f669c04bbd499358a1f008f7e59e
+roster_hash: 94681fa4be3fc40e120eecad3dcafe9989faa42aedc48caf9f73f3ebc150040b
+contract_hash: d1fb14fe7bc3dd5800ca015da53b0027980ef7e13aa983c3aa8dc7857c517ec2
+documents_count: 26
+version: 1
+canonical: false
+family: null
+semantics:
+- type.external.resource
+- workspace.external-resources
+base_models: []

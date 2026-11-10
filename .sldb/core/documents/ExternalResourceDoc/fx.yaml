@@ -1,0 +1,22 @@
+name: fx
+path: external-resources/fx.md
+source_hash: 0d248c0044cf8cf56197f53b570851ac2b480f1cb84abee7864661060eac5d45
+content_hash: 442fb19c7cff442a35a55d81e2ddb1f60968e24609fcc6f47926806c3f38c9a6
+field_hashes:
+  name: 2314a9db72a8cabf7daf5abf6123823580bd0c95212f6d760f63d11057808103
+  summary: e6bcee264862ffa19e6e0c29f5fcb641c8a2bf4040885363ab3845de958103cb
+  page: fb07ae25fca97f362be8ce30e2b504ca9c37735038a849376d56b3f10b0390dc
+  usage: a252faa1084d37e2328970773c30e542f75b60791876d47098c7e6c77f47d83c
+  tags: 92eb51726b8d5e2c290ddf6fdf7f52de868e8e62c69ad123ac0a7a978d7c8a69
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: 313790066f73cd19ae2a702a3730b456e76ca11dbe4741a39ec642f68e24b974
+  status_notes: fd733c01a663ec94afc358390c41319c42ce197a0d1d2673759085d03aa6d861
+  issues_log: 47e1079a165aac44326195486f7840e96be7d0e05711ef29f13008b1153fdb48
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:fx
+- topic:agent-cli
+- type.external.resource
+- workspace.external-resources

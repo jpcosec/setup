@@ -1,0 +1,19 @@
+name: scroll-craft
+path: external-resources/scroll-craft.md
+source_hash: 6e2e41e716f3f0db38cd08a1af47a8082987885f72f1b64c4078fc537cd25227
+content_hash: 4f78db7e004c326e34c934f18bf896c3d372cc0bdafd3fe05d92eb7f5984c73b
+field_hashes:
+  name: c5b04714782d633ddd8b45750db79251839846ddf268c55f3eb53bb4dcff844f
+  summary: 9c6617ef0bf2f56d71c46b3eef764f59d356587963819b5ed8c054b104cdd397
+  page: a6886c3656ba6a2d666033c65600005c2599e867dc788914799df7b305488cb0
+  usage: b1e459663ff26f1dfff1c58dba11ef06e6866c33778d704bf0328315b583ebd9
+  tags: de386993bbdde68e48bf765697a29bb3ca2d0ec4fde38b057c40790e1e956b21
+  installed: fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa
+semantic_tags:
+- layer:agent-skills
+- representation.markdown
+- source.document.markdown
+- system:claude-code
+- topic:visual-design
+- type.external.resource
+- workspace.external-resources

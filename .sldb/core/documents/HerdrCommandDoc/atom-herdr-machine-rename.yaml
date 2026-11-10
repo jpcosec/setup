@@ -1,0 +1,25 @@
+name: atom-herdr-machine-rename
+path: desk/atoms/herdr/atom-herdr-machine-rename.md
+source_hash: 500b1f1caffc7e1c938c85c59ef07ef9d5ba1c092937da0d6e8ac79fa49ee0b2
+content_hash: 7bde5d3b635017cb2ea3d90a4577a2b0d66bbe08e62ac8136b837b3f31146d0d
+field_hashes:
+  id: 94f92b37d28fde3fa43d19d4e2ff6962ae3a78cb99b54fc585b3a4ddf3996361
+  command_path: 08b9faef6fa022affe678b3f3a415a497ebc66611e48ca8337affd43ea8dc0b1
+  command_group: b9ec1503b2a417e9d1f77a8901fce3229eec7fbb4ee2aab8dfa4479ecaafbb0d
+  synopsis: 3647394a65daae3ea6b4e7196b220c147030ff68636127635e660c2821fdf092
+  syntax: 26fbaa5deeef74bae8c25e9559ade56769c7e846d8a90b9566118e5ccd06c05b
+  arguments: 405698f18ef3048ef0f1f2020dba78769325c63580a79c62d69b4af8cc80d741
+  tags: 5df3505a8e6b8bf5ddcd4cc20a1b8f9a5b95052d191a44f6dcc5740e5a1c2dae
+  returns: 1bbf1c3c33382870514b56ceb9185c496b9076ef984662b3f062826332cc2a50
+  example: 9708df2fb58850b111769efcc6020ea5e66f48fddce737f8d599bad9adb059e1
+  errors: fab7a451f608d32289e6567cd6c17c6722fd504ae6ababd654e6e9915d5a5fc2
+  notes: 0c5f760a264d33befaf01913affdd0035639e26c59870f3f00fbc9893059e198
+  provenance: 0655220b539546e1eddfa41876d20f8725e8efd0114630c6fdc6b47d7e74eb0d
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:machine
+- type.command.reference
+- workspace.desk.atoms.herdr

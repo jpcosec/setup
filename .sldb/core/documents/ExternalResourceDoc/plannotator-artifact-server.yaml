@@ -1,0 +1,19 @@
+name: plannotator-artifact-server
+path: external-resources/plannotator-artifact-server.md
+source_hash: c5e9a56a9054d18a9678660fae591c4c5b553e0fc14a4583fdd68e5604ef3616
+content_hash: 0558d1f9b5542b41d53d1df3f74ac520184166c8515e70bcb7d5dd6ad05fe388
+field_hashes:
+  name: d3f53c1498613291808cf83779a6d0387b21907ad0cb0907df8933f2126aba0f
+  summary: 1127c70c50258d78b433c5e937a890e0bc37e93a588dc2f22409fbc9ad1f7048
+  page: 4710d8c5e11fba4703203ff34d5149bae45df84d4d63b141557edfb6646f5377
+  usage: 633605ad1dec11bd9fc6d1077e46ccc74a551678bbc4fb0007e509ed64e94fed
+  tags: 9a3b418c06ebec67579473f9d441f3f797d51560866345dc44bd5ee228280e2f
+  installed: fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:plannotator
+- topic:artifact-management
+- type.external.resource
+- workspace.external-resources

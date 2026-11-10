@@ -1,0 +1,18 @@
+name: repo-antonia-gian-repo
+path: desk/registry/repo-antonia-gian-repo.md
+source_hash: 9798a863d96a13f5a9a13fa22c599ceb90993c79ce0ab18de73d4d1d4e7d4a7a
+content_hash: 513e12e7e0aeecabf21f7cdbc784a631c10f143a04f05f68814014fd913f2de8
+field_hashes:
+  name: 2742bcb3881d6e9e080f569327eb1b167098c1c38461264f3ca6fad2fbb2153f
+  id: 2742bcb3881d6e9e080f569327eb1b167098c1c38461264f3ca6fad2fbb2153f
+  path: 65c3f91576522720592e9289329944c5c4ab0c3849ce5f1189fafeef56dccc68
+  status: 9ce8617ea39c62ea5fe4f75c1ed58b0e4962f3e502cd2ec6981044c9de6ce43e
+  description: 1376abc3681941ac44cedd3507ec03b956d3cbeb1f8c154f006d86cc302fb0c4
+  tags: 1c57cf7f81041d992a3047b03b38027bdc636e9e7201c2eac9fa5c095bd15449
+semantic_tags:
+- client:teva
+- owner:antonia
+- representation.markdown
+- source.document.markdown
+- type.desk.repository
+- workspace.desk.registry

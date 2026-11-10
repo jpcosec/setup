@@ -1,0 +1,26 @@
+name: atom-herdr-server-reload-config
+path: desk/atoms/herdr/atom-herdr-server-reload-config.md
+source_hash: 92e74dd141ab35528f4640bd8c30b810bcbbcf2bad0bb0300aa426dd2ac4e3ad
+content_hash: 8e097b9cd9a0fd1ea497f349e223a25a194d5a6625d2819c3c672747afea43a4
+field_hashes:
+  id: 70c23396126896bee9b113a281ee709cf086c89837343cee497ff17c6466097e
+  command_path: 7a744dbd0dbd2a6d276ef4ec4683a884da8370bb3b5cd6c6212e5a360916abe6
+  command_group: c0f0ad2c21d3bbd26199e6c3df4caf0fa1dd4277c0a3f2fa1b82d06e3d993bb4
+  synopsis: c02de7e6eb70c998b0f995f0124440a7b7cfb3a0112f6e615000a652998ba57b
+  syntax: 7a744dbd0dbd2a6d276ef4ec4683a884da8370bb3b5cd6c6212e5a360916abe6
+  arguments: 12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126
+  tags: 02f9117fa4965970ae40ed310ef2ba45a0df85e13dc93d2ba18e7667afe416c2
+  returns: 8cb8959e4eef1975382efd53decf3b7822faf5d0dc2ae0bd48e195a5efda283f
+  returns_jq: 90d02b9d5b5c804054aeda5115221e44cbd953161de013c688332c6ceeb89af2
+  example: cbe001703db8affaba4108146d29f3bd9a767572167f89da9ed7f6b59ba9a1ab
+  errors: 665f2c64b6d8bfdcdf32146cee66449def5136d9d2a2d20c861a9e3193a43f58
+  notes: 243fd3f4b1372eaf8d704d245d2a9ea315a9e6504c7182ae3ec85ec16ea1a64e
+  provenance: 3e93f14636dd49a525862c5c539307db8397545db4673f09daca9681fa6c28db
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:server
+- type.command.reference
+- workspace.desk.atoms.herdr

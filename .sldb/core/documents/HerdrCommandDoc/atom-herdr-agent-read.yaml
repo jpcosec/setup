@@ -1,0 +1,25 @@
+name: atom-herdr-agent-read
+path: desk/atoms/herdr/atom-herdr-agent-read.md
+source_hash: 1fbd859f9163e728f7c6b6a7ccb4b680af0a69a25a186f48da390cbd66c1d44c
+content_hash: 95f5bc88d2797a7e64476dc252c03d5c52be3998bc8cf81ab2721da14b9fa197
+field_hashes:
+  id: a1d5e3919791a47a6c8e65aec414b4f8e86af1b6c310f7de83daaf2a16f28368
+  command_path: aa9391f3043331a8e677b7c35c3a487907117fcb147587b5df35881ec19f1fc8
+  command_group: 7649b444a37e5ea51af536af65bdde29d549803a064bdd0707db6a00c9285673
+  synopsis: 92e301a32073bfdf79b7fb921403a387e059b790a864cc762851d87a279b58a8
+  syntax: 83d0a71a6d4fc6be2e9fd0be327392047d4c954633387678abffd53c8fc10d89
+  arguments: d9adf8544edccece089c28c416e14bd4e5d4fdb2e6b4db7c49c56352db97cd10
+  tags: 3b6e3c75b7b5cb0468e1b6b61ebd4e1a071a300cec269ea18d13b9ffad3bbdb5
+  returns: a1b378d7c6261887eb46f0cb056bfa541163c56ead9e3b9106529acec8cfa906
+  example: 681747d816e9a8f98d662855c6a854e4269b127bfe2ddc4cb7a8e2ccbd504aab
+  errors: 830d9c7a0c3a15ef71ac1836addda8835aa6b1ce3e4a06ec0534016dea375727
+  notes: b5cfa56ecc9a197cff4e5a4de42671e17af557441f091b955e6e17168040b0d5
+  provenance: af6d34fa1783e67a5d033de1aa08433ef3e910568c1cca57d78f452f6033461b
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:agent
+- type.command.reference
+- workspace.desk.atoms.herdr

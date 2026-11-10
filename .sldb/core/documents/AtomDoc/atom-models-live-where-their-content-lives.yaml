@@ -1,0 +1,19 @@
+name: atom-models-live-where-their-content-lives
+path: desk/atoms/atom-models-live-where-their-content-lives.md
+source_hash: 5b1760fa6021271538349f04de38feabade685390ffe3deedb954497660b09b8
+content_hash: 4ca9637babc4f9a731952ab9087fc66fffa4630232e0996c8ddcfd8808bf6ba0
+field_hashes:
+  id: 2bd89a60a1bf86602fd13e4b3bb12ba917de49d1c965a2091e1f7c67fd618a1c
+  title: 11def5bdf867e3f0fc65c19cd23a4c5913f212e1fd24b54551900571fb42e985
+  five_wh_one_plus: 43f94244d00ce4813a89d3c0d15e1842fe2cfd95ce9fe3b063dda9e7983e0063
+  answer: 9d8dfdbc7d56c7bf30b63e6bf47d4ff921db7435662b8e86295660976928e7b2
+  tags: 06b7a5488a13d86ceda3588f6e8e24fa53f9bd7059ebea7bb12693288b6b6824
+semantic_tags:
+- layer:document-model
+- representation.markdown
+- source.document.markdown
+- system:setup
+- system:sldb
+- topic:structurednldoc
+- type.knowledge.atom
+- workspace.desk.atoms

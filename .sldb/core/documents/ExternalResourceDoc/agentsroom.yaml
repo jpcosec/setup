@@ -1,0 +1,19 @@
+name: agentsroom
+path: external-resources/agentsroom.md
+source_hash: dbe4808aab6b4d8e6d54fd7e48429b46e3a5836df690d2b0153820641ed4f7b6
+content_hash: 4c09d6465c9be567c44fa127d0f7f20b3a2591907e65967c3312848f77bb4caa
+field_hashes:
+  name: 71b9738fb4626957c35542472cbe303fdc985af99fff5388f2a1b82b772d2234
+  summary: f4bfa4e61dc35557638703af20e647a1928efce562b8cd9d1f8be78afb7c0b25
+  page: bff4e2a049e315ef64aa2c253a495d5b6c6c329f048334e1a53af9db63e900bd
+  usage: fe14843675c45af4134210846bf1f9c73fd08ed76dd115bcf220a324f8363ba1
+  tags: 2093fa94720aa91cac53534553de2f503ab0ea562aaa0c1ab4e1374b726851be
+  installed: fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:agentsroom
+- topic:agent-ui
+- type.external.resource
+- workspace.external-resources

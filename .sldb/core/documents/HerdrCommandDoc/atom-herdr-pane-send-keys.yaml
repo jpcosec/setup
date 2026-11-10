@@ -1,0 +1,25 @@
+name: atom-herdr-pane-send-keys
+path: desk/atoms/herdr/atom-herdr-pane-send-keys.md
+source_hash: 5fa332d4a7195bb170da7f06f1b8834a5ff5c35c317271a5f4ecd34589682b0d
+content_hash: 70e2250ef03199e05f8a50b05a23da9ef83f5bb063a00ee5d2e56d75a3ac05cf
+field_hashes:
+  id: 78f72a7148eb4811a30aa217f9089a2397a7dfe72ae153a21cd23b10f7963672
+  command_path: 4235b6a9b0b0a3df1301f672bf88e6277e83eeb791d6a9537bd93b9daa8793a1
+  command_group: b09dcc9daea96f63af6a705986e8fe3698bc0191cdbc52e87e3ac52afef3145d
+  synopsis: 5edd143f646c63eb7ca0b0157cdeed6e4e40c1fc4c459594d45142f2657355bc
+  syntax: b12cc923100bf6a9b9c5ebcd03aa57a433b60d067c8af2e94455e361fa7f39e6
+  arguments: 2fd6c70a37d1a6125b302dac119a031597697a33e8b5e1f32d01b2a4b0944881
+  tags: b73d11ff7e3e93363bca61e91a45307133caa0d581dc8affb6eb1207392a76f8
+  returns: 7dae07d94e225d6b118f04ae4324d6595be4a125f718fa3cb16bdc460c65c78e
+  example: a0e3916cbe29906d45f271845e50adba2aa965fcac40ddd98605c5fc3eefdd09
+  errors: cd08fe38acd36085c4e49fea207f6658a6f75b921da831fb4614b0275b26fbc5
+  notes: 994466e49423d1e56c493b5840a17f4df7fca9c9a87fe5e19fe7f1b7881c0ddd
+  provenance: 5591a9edd18e8d01e3bc4344b29cf4d2c1e481f753cb590f86898c23fca8b7b9
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:pane
+- type.command.reference
+- workspace.desk.atoms.herdr

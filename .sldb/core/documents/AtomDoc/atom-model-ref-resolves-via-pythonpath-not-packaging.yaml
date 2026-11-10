@@ -1,0 +1,19 @@
+name: atom-model-ref-resolves-via-pythonpath-not-packaging
+path: desk/atoms/atom-model-ref-resolves-via-pythonpath-not-packaging.md
+source_hash: c41cae16bacb8dae5049fdd67bc959b5208f6c8ce7e13a282ecf5db0f698c35b
+content_hash: 0e42863df04c3b6c54cacec56428e33dea8f9cffade258fc0249190ffe8ebea9
+field_hashes:
+  id: 9a622ab208b9ccad2c4d69c601be2788bc679281fc8345ab20ac78b4eaf4a31f
+  title: 9627a2a61d80430744b0e688bf2e7c4f21dc5b096c9eb7617639151dd3ca9467
+  five_wh_one_plus: 5cada7d158df7d5d2f211af6f0f652e095e9f6ed1f2f2da0bd61ecab7e8ee74f
+  answer: 4712e3d65ac9401de0f202ea6b4082cbf63c9395dd394e21fbc299948812965e
+  tags: 06b7a5488a13d86ceda3588f6e8e24fa53f9bd7059ebea7bb12693288b6b6824
+semantic_tags:
+- layer:document-model
+- representation.markdown
+- source.document.markdown
+- system:setup
+- system:sldb
+- topic:structurednldoc
+- type.knowledge.atom
+- workspace.desk.atoms

@@ -1,0 +1,18 @@
+name: TaskDocsDoc
+model_ref: deskops.models:TaskDocsDoc
+path: ''
+documents_index: .sldb/core/documents/TaskDocsDoc.yaml
+sections_index: .sldb/runtime/sections/TaskDocsDoc.yaml
+model_hash: 737f0db493e9bb75151d0178731300587e4c66ab08677544157cb21b671dc4cf
+roster_hash: 20f7c338a81d9618b5b38d757b1eff505d1a3625a560e7ac3bc63fbfa7b320cd
+contract_hash: 0b7ba3b70188f4ac397f6ed0e69dca858c95f58a63ae959e5480aec8202d5904
+documents_count: 1
+version: 1
+canonical: false
+family: null
+semantics:
+- representation.markdown
+- source.document.markdown
+- type.workflow.task
+- workspace.desk
+base_models: []

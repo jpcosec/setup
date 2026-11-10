@@ -1,0 +1,26 @@
+name: atom-herdr-session-delete
+path: desk/atoms/herdr/atom-herdr-session-delete.md
+source_hash: 2183975f40c039d70bd11b79ddad8c6b5e7576b4b6d6e204231df2f8d873cafd
+content_hash: 68b0ba23c7440204b96994116550d795a2c364024577c3943933b7e5a560c348
+field_hashes:
+  id: 3979649d6d0eaa8834384c5cb6ea4ff54ca56f6ef4e3b6eac4b5cb458fcfbf12
+  command_path: cf2845af4698c689dae5746861236c8a32a8f68b4971479317d60447f59351ca
+  command_group: d4cd9053a12d5c8ed47e7b71a96e426a7ba4be9cf2deb5ae0b514f1c6749ed1d
+  synopsis: 1b9f2e73d646993f6ef87418ec827ba55965cc4c64459d965367c4cb5950839c
+  syntax: 544858a549f8ca122725c590904cf8b1bd0db5a64ba8244d847006e12f8d0ac6
+  arguments: d3fe42a6127ebdc9a2294ef538f0d48a75cd89dde0dbe4c6e44c5b1101ba9861
+  tags: 5e85eb7d29d87e6a9f25a468f3d5a32575adb8c6dfd19dd8e1e9c0d31b6791a5
+  returns: 1e9c7cd3daff6b495fdbce807589d26ba4edce78ebbdf0884bf6e6ad49172237
+  returns_jq: b15a37e3ce6b0ad7ccf8fb7e04a62c40e3abde0319b4bd4050c26b4b2652934f
+  example: 596d324de881f5f22f5f8f956d66651c88a8577f746f06bf070232e67242c17b
+  errors: d5e80b390d07211f585c1e735fbe1bead4de0a4fd408781592ab509c910cfcff
+  notes: 79aaa10547c5c7f68f7dd4a323ffd2aa85784f3ae8ff67571bd30979829752cf
+  provenance: de4cd0ba56a5bcafb7ff9105d58df1c335a2fed62fbbb14df7cc73a2650a242b
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:session
+- type.command.reference
+- workspace.desk.atoms.herdr

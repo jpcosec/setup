@@ -1,0 +1,26 @@
+name: atom-herdr-api-snapshot
+path: desk/atoms/herdr/atom-herdr-api-snapshot.md
+source_hash: d6535093960a88f4a0ba2276f856408dac96e93c689c35ba8791f7b821844507
+content_hash: c23eb634ef7c0d3f12f538e2123a43ba8fb198ee404808f4b1acd23edd3b3739
+field_hashes:
+  id: 6af745c876760dcf6e67cbf5c9fbc58db0e1503863420454421a0b9dbf655e29
+  command_path: 8812475fd004b14bdbf14f3aaf705cd169f0cc19fa9369381f300ea381428972
+  command_group: 63e3a42fcd0c2bc3820823b61f131b485a5d862055faad68bd11e4d7ee5ad107
+  synopsis: fed26edf35c811879ff2c1347d12f78b98a83f2b65983317f45dbf9e47d2799e
+  syntax: 8812475fd004b14bdbf14f3aaf705cd169f0cc19fa9369381f300ea381428972
+  arguments: 12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126
+  tags: 9ee391150cd8b30fc517c4f3b6260fd257267a278f36d7c6becc7eeadf854f6e
+  returns: d9d5ae9f854de0f20990424f7be22645a493d0dc5141b4e225e34001aa6a2897
+  returns_jq: 34fb48fc358807fc7c58d3545939f8b853f6254391bf2bc17f929ae4084834af
+  example: 01b5335ebeecdeab09bd5e7d71ba3b653da3f55dc3719173d168f911434a3764
+  errors: da78f43c3e8a103692e3cab347fd691e71abe358459685a8ce977f4a82a10f6b
+  notes: 4cb7fec7add94376e5059f4318b1cf775cac8822748fdc6d814620b429e8b4c3
+  provenance: 323b6c988183537612d0040b9a76b3c0b59cc70da1fe858ee0e6d6a2ad817ed7
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:api
+- type.command.reference
+- workspace.desk.atoms.herdr

@@ -1,0 +1,21 @@
+name: deskops
+path: external-resources/deskops.md
+source_hash: 0f32da67a9cbfe2ecf0734af2b3da0f61611ff510f1b43666d0dfd826da44e40
+content_hash: d701a2b14f9f5fc2458ef701e985af6d3935b952f437109b1a120e2d82d2aed9
+field_hashes:
+  name: cde58a45ff3b1dd914b31a8767e5e7fa16688e6ab89ffc59d8c479e2afc251ec
+  summary: b5697397f3450410bd5e17a8f484c47e674d2635cc20a94460e176c8989824bb
+  page: 1cfc342931e32d5b2acdc83bf21582f2d4e6a78a376d574362759efaf329704d
+  usage: 1f99b98d0e98c8d7949b8096b3faa8fc682c91a623a95fca86dc6c3cc485b018
+  tags: 8a8f456710ff8796b7f80b003272218aa27b435112093c09ef2a79b197821bc5
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: 5eccc0e06a4a5586fcbc34274c7b0ae66d4bd551c661811994d3c88810807475
+  status_notes: 60a0f402731b95ee252bd93b8330337d1f2fcd05c1d65e252f82cf5c56eeb0c9
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:deskops
+- topic:workflow
+- type.external.resource
+- workspace.external-resources

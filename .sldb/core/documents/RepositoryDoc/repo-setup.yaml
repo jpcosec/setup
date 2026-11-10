@@ -1,0 +1,16 @@
+name: repo-setup
+path: desk/registry/repo-setup.md
+source_hash: fa276d041481627f2b1294f8a5eae1f6c074c35080abd747c3a42fa74579f333
+content_hash: f8fe8621daf97dd6f345501ee627497ba0a7f97b9a092a339f93cc125fbb9349
+field_hashes:
+  name: 59b3271285bc5043d298c95e8b48d92f93cac65ed7c9136b86f43063bf3b2b21
+  id: 59b3271285bc5043d298c95e8b48d92f93cac65ed7c9136b86f43063bf3b2b21
+  path: d202639e6df6c4750447ddb1284db04b5a789d9855acf0b031c5b78d7f2f85ec
+  status: db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93
+  description: 44e7c7228602e9bbffa81c81298a2d7b9ee3dd594f1638fa1823d7a830d72478
+  tags: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+semantic_tags:
+- representation.markdown
+- source.document.markdown
+- type.desk.repository
+- workspace.desk.registry

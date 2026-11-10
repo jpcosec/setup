@@ -1,0 +1,18 @@
+name: HerdrCommandDoc
+model_ref: herdr.models:HerdrCommandDoc
+path: herdr/models.py
+documents_index: .sldb/core/documents/HerdrCommandDoc.yaml
+sections_index: .sldb/runtime/sections/HerdrCommandDoc.yaml
+model_hash: 71b8844b3bfcf4a59943b3bf91c36bb0599c2529c97566c691be600c86112c98
+roster_hash: ccac5f6e1e70d335c2f1d4782499c084c7992ac419252c37e670379857f3d19f
+contract_hash: 9ac537f409830f58ca8747f0c98ccdfe60fd894e5af174cafcceae5561ca83f2
+documents_count: 80
+version: 2
+canonical: false
+family: null
+semantics:
+- representation.markdown
+- source.document.markdown
+- type.command.reference
+- workspace.desk.atoms.herdr
+base_models: []

@@ -1,0 +1,22 @@
+name: herdr
+path: external-resources/herdr.md
+source_hash: 672713db90a4053e0af35bf0c8639c3cea4a283afb0a1237d1473827d959b410
+content_hash: 8d2500ac07f62f6bd1c76900c4f1e81618aca755105d2662803735ecba4ea94f
+field_hashes:
+  name: 3be7a0e6bc07c1fc7bc5fbe2818c2d239e6f418b502c771e3f380eb3ce81a6ba
+  summary: b40cb6478f5673e7f6a39c02929cde519fa094131c03cb9d67eef52af0fbad3a
+  page: 67dd67f4a2d0c5d46e8b240a2ef640204c1742d7aaaa63d27ad9fd3cd736d28c
+  usage: bf575565669530caf19a4358e2792a852311a3b566730796923f7a2544b48164
+  tags: f5ca0f9d262fa13f6651ea746a5a49c563da1fa4bf5819d9096197e49e91dad5
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: 68aa9a1d0574513837cb353b53ed74bea196988229f8fb053499495cdd5a94c8
+  status_notes: 2e01fe0a57f751cf55d9a56221d6a93bf5cb1f5eccca32b0ac929729bd556921
+  issues_log: 3b9e6cbfa698ce488c0dfafbbfb606cee3ad9361f47ff41100a2c8ce95def7ac
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:workspace-orchestration
+- type.external.resource
+- workspace.external-resources

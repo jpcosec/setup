@@ -1,0 +1,19 @@
+name: sam
+path: external-resources/sam.md
+source_hash: a77d72ca69c5f077ec4d752edcaf370668d3bb7f3ff00375ba27c33c5532461c
+content_hash: 28c9fd6130b1d3f924f65e7d590628eba96bc0e96029e869868b4ea423deec9e
+field_hashes:
+  name: 6d1f23344978f95b66ed29ea71cd29a74681d3a2bd84ff57798afceb4fd408bb
+  summary: 0edc594294a9cf2ad03f38b9cb30d7c1f3bf406dd23752ae3642b84fa3255c37
+  page: f618c300ad92e6cd4e5241de3dbb18994fd3097280346780c652f56ffe45d41d
+  usage: 299627b0c6744bdccc43e651f5fd6ce4bee6f148e557712856aad82245350dc3
+  tags: 596cb3fc2861eeb33fb182cdd6115103f5d460a0e0bdeb875cf6f2626c88539b
+  installed: fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:sam
+- topic:agent-networking
+- type.external.resource
+- workspace.external-resources

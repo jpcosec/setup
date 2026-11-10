@@ -1,0 +1,22 @@
+name: codex
+path: external-resources/codex.md
+source_hash: 1c835499f5c94a8f49eebb227f0ee8aa39107bdf5fd665c9b2fa0f64f77fe245
+content_hash: 7d9a230cc98768c40cff9f6ed35fd4a330826ab94184d12b690d84d33efa7fb8
+field_hashes:
+  name: 93cac0f0eb07b59d630c054d3d8b5bd023de36db77936abf08ab6e5e3898d5f7
+  summary: 87495de9c5a5957b3304f7cf51ada938e62d1634453b092f58d75d617a1b220a
+  page: bcef3eac03f04234d36ecb0cacb09b2b23c0ad5c14ac3a560354b0c0224fa973
+  usage: 9709af2406f4ab3fd6fd2441a5ee176dbd4d3138630eeef9059ea59ba9a61074
+  tags: 9c278528f24727052f8d0a9845fdc9e3fdb3cf1a3a8684e41ca85e64772b3e6e
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: bb7f47dac4a30fe006a8101063a6c0873edc59a8de61087f8ddd52085499c601
+  status_notes: e02675cf5a1bf55244022e68cc93d82353f0a33cfebe177c1e6d708de6fee303
+  issues_log: 8b5be145cad5db48ecf7ab53dda57c92bed1881f4ea76eab1ad783cacdd8d6a4
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:codex
+- topic:agent-cli
+- type.external.resource
+- workspace.external-resources

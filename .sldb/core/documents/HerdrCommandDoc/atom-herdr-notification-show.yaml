@@ -1,0 +1,26 @@
+name: atom-herdr-notification-show
+path: desk/atoms/herdr/atom-herdr-notification-show.md
+source_hash: 81c2f843fc37dc45af1ef2856e5205c884fee3dbe604f77ce34400039772352c
+content_hash: f876638a62d6fa9f6a817369e28caef7d2f89c225f1bbe1f94886b9114ac10aa
+field_hashes:
+  id: 75a19e569e4a5e9357ae633924eb3782e3ab420eea484c64187a7c2f6c5bcf1d
+  command_path: 7eb95f8c3578e5acf98c422fa697197d65b67f25f22910ead3b646a553a7b80a
+  command_group: 59aac10c3771d290f5c077c33126715dc67f3d901c20940728f88118492bf221
+  synopsis: 99eb3ad83af2af332377a46fa75fc6c5677a00eacb8baf000bf3e94668dd9b78
+  syntax: 29210fddfe9936c459a11133b41e16c34160d6641da144ad1db3cb71a3496032
+  arguments: 5803908f140b1f33cdb2d9c9d8fc3d19f55aaf6e23b908aa193996996ef90146
+  tags: 3ebd5ccef2a556d5d57b15f409517abe87e97011111f56d49e8ba4c1c90f81ea
+  returns: d9a2c8bdc75cb395dd99dc16424dfda012699a358fa00d7c6df69cbb3b0e71f4
+  returns_jq: 27bd35ddcb5b4b3888e02d3ba08d33d82ebe1a31d0e3741ac74bece1f11558a7
+  example: d004f473454c20c99bdf675ffa9ca17289042b57dca6e7bc1bf307130a2d1378
+  errors: a3ffb412b04033887827e48e288f7e61bedaa740e0cc67fff1b59f3da07ea080
+  notes: 9dba9bbddf22b109c19d048e1d86a7d84d20277378788954a53d11bad388b26e
+  provenance: 82fe194bcf353951b8304a7f2b27c6aa90b984d03b01d615715c818fb13e47e0
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:notification
+- type.command.reference
+- workspace.desk.atoms.herdr

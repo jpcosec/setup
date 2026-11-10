@@ -1,0 +1,25 @@
+name: atom-herdr-config-reset-keys
+path: desk/atoms/herdr/atom-herdr-config-reset-keys.md
+source_hash: 1be0f192bea956fde065a360e4c7161cc02d1d0f07bb06f06fcdfc231c73e00e
+content_hash: c2985ba3bb05fc539eff47ddea6016ed4ee54ef3ee835ef9e1f4e55cd6bb6ffb
+field_hashes:
+  id: d9f178214a54cd26906f277a80412fa1e78a7e37a394bbb830058774c8b5993e
+  command_path: 280ee2ed480b03bc93a537c06245ade2f587e3e80e756201a4688228a9b7a934
+  command_group: 48882ab48bfdf3bef2fe65e3304e91ccfd8f74e357c183367ad6fe903fe0e697
+  synopsis: 87b91617bc659c6333f35328a31468f118d79739863ba424211bde4a66b3c701
+  syntax: 280ee2ed480b03bc93a537c06245ade2f587e3e80e756201a4688228a9b7a934
+  arguments: 12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126
+  tags: d716adfc057a95d949d42be2bd43fc320206d5dbe4e3190d0b4872c19e01f239
+  returns: d811486bc34eaca4298f1b7c537c8dea9c1f5b25198ccb15b61dbfe78c5a8184
+  example: df34bc8b723bd8c11905b9bb2e7c168857abd64e742eed1b1b531ef4c1f38dfd
+  errors: 34d58834bff589eb84d7ed1a3c6dc94722fa5ea9ebf43c554d6c93f22a419615
+  notes: 2e98be2f30f1ba8ef1e63e5cf363c361560d1daf5d4feb41413eb384fcb24e8d
+  provenance: 777fc154fb7542d78eab2b943afe919d2d5efbbd41002217fa820484b07b6a5c
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:config
+- type.command.reference
+- workspace.desk.atoms.herdr

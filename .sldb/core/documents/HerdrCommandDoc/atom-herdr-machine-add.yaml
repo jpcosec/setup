@@ -1,0 +1,26 @@
+name: atom-herdr-machine-add
+path: desk/atoms/herdr/atom-herdr-machine-add.md
+source_hash: 4f2dab2bd6d346f05fe9a2f51225e69af46c9b9e8a02a87947af46a15ebceae7
+content_hash: c72c1acab13f9206e29e00e011734701e3cd077668837d18ebd941d9f6da6830
+field_hashes:
+  id: 778eacc3261628a9ae47fc9ef2d397b9a4ebed4d5b9906cbe8b401865242bc83
+  command_path: 7afb40590e0b1b6796930fafddbf29eef0a0fd3668aa918d8db66b7286bf3147
+  command_group: b9ec1503b2a417e9d1f77a8901fce3229eec7fbb4ee2aab8dfa4479ecaafbb0d
+  synopsis: 10d37b56f50d865a6467e384d0067dfc3f41096c53cbe99f67e7ef6ae9cba279
+  syntax: 987571ec232eff7e69170ac05dad27675f06ac56ce46da9474a66b84eb73d68a
+  arguments: 06bb9913a821713f6bfe0c1fca2690e77cf34c3ac7aa1812ece8090a91a98a5a
+  tags: 5df3505a8e6b8bf5ddcd4cc20a1b8f9a5b95052d191a44f6dcc5740e5a1c2dae
+  returns: b9afce577566f867dadb022279c06f373ef39798cfa91e4283470160baa6bcdb
+  returns_jq: af3932b23272dddf03ca81afb5763d11650f12eba50d54145aab8e3d8a1f0e39
+  example: 4bc0d7961ab212c39b8ac1677f2b5172648d2b0cb1ceb2fecbabcb16078a4951
+  errors: 1fb7799256e8c80177a719c9cf075fa3ad41b4cd3d764e2e9f68a2aeff81b5b5
+  notes: 3296437a280551b05b73a4443f055b7e3ad3096edda4563a7db2e9e88123fc4d
+  provenance: 154f4aacc915a00f19096ee9d2e7c71a3fc5f94fcc45a3bb454cb6aded059c9e
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:machine
+- type.command.reference
+- workspace.desk.atoms.herdr

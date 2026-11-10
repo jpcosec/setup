@@ -1,0 +1,18 @@
+name: repo-pron
+path: desk/registry/repo-pron.md
+source_hash: 5a4330f561ac8aedf23c4d74627435b0fd9b9e683c740b5cbdbb8a177843c411
+content_hash: fc7b019a3ebb37561abf063c0d849aaa0260c0861f26f1c76cc9b72b4c685297
+field_hashes:
+  name: 1e6e84d52f8d8e656cbd188d8ad739f7b63d1bbc367d69e60d7847878a083a95
+  id: 1e6e84d52f8d8e656cbd188d8ad739f7b63d1bbc367d69e60d7847878a083a95
+  path: b5c534a8958cdd1bde1f90bd2a8f5d36c4019082f71ab8cb6abdde48b8498814
+  status: db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93
+  description: 4036d99443208a714df814185b3125f2507449217719e9b2b86e51b3480614ba
+  tags: ff87bf32566e390c07a7397972e9d2082cff010804f8fca2924855f05d0eb32d
+semantic_tags:
+- layer:tool
+- owner:jp
+- representation.markdown
+- source.document.markdown
+- type.desk.repository
+- workspace.desk.registry

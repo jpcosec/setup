@@ -1,0 +1,26 @@
+name: atom-herdr-pane-rename
+path: desk/atoms/herdr/atom-herdr-pane-rename.md
+source_hash: ab4f731a005913a09ceb46605b6cf18f9395504720aa7c6e5c949fcdb775e3ff
+content_hash: 2d4422c156c89d9732786a37be8b1732f44714b25a3e3b94e4977bbe6e6046da
+field_hashes:
+  id: 96d39e18338ca3caa4cdd0230d215e2ed40ad2ea315f6d134562c62cc7502c3c
+  command_path: 660c2c8f5ceb5ea545d0b150ed4f80ef2a625faab442b94263eb5013471c789d
+  command_group: b09dcc9daea96f63af6a705986e8fe3698bc0191cdbc52e87e3ac52afef3145d
+  synopsis: bde715a42f244cb59d73e44e925894ed254149219af34fa53c7321799aefeb1f
+  syntax: 1f72ce7af1ad517ef48efb3f46fd0760605048f05f4024a9c57ce9b5551a5845
+  arguments: db319d0037d32902b37295bbc84d71a788a24286b2b2a74f883042e2aa1962d6
+  tags: b73d11ff7e3e93363bca61e91a45307133caa0d581dc8affb6eb1207392a76f8
+  returns: 07d0ffb9d68b1e56a66a9d72115834aabc9773ead50df082b08d999d84d22088
+  returns_jq: 304685eb3dce5d84177ebde65b4a7bd7a84cebbc7182e7551279f8bb47791ec3
+  example: 87e27e211586b525d181f1383603dda756a8046e7941fb7d51770d80fb2e68f9
+  errors: a207faa3b09a4aced086105e31fbd7759e85a5e853e9b92c85514c2fa3b0035b
+  notes: 15b63c2b6f8a171c7f709b9a78b1362d6149d7b88282e9c5cb179d4de28383b8
+  provenance: a2968e71f1af1d1e76ba9e8ae5334a05892edbf5ac4a2dcc8373ba0ceddd8523
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:pane
+- type.command.reference
+- workspace.desk.atoms.herdr

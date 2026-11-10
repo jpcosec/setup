@@ -1,0 +1,18 @@
+name: repo-antonia-agentskbs
+path: desk/registry/repo-antonia-agentskbs.md
+source_hash: ef29ced749f3c2b8405af5ed5847a36f091aa87ea6afadfd1fce37233aa203dd
+content_hash: 620d5a0410e9584a82cb0494b3149b63df35d4e7e943e48c4a854ca63e18057b
+field_hashes:
+  name: 50ecca6c61c83643cbb5dcbe724a37bb56f7fa412d4895b09e75806aa86ee695
+  id: 50ecca6c61c83643cbb5dcbe724a37bb56f7fa412d4895b09e75806aa86ee695
+  path: 517fe357a37ba3246678987f921d6610f6d414869300670808d322a0cca9f913
+  status: db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93
+  description: c255c7a3e411736267704eb198afe0cc60ae0f056b8dcbfaa25465937b009b07
+  tags: e7461869da37c8dc7e61e62ebebf20253dc00336c0aa06b2807b3ac28cbcbecb
+semantic_tags:
+- layer:data
+- owner:antonia
+- representation.markdown
+- source.document.markdown
+- type.desk.repository
+- workspace.desk.registry

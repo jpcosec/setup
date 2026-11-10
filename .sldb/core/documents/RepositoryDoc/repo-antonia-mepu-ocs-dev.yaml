@@ -1,0 +1,19 @@
+name: repo-antonia-mepu-ocs-dev
+path: desk/registry/repo-antonia-mepu-ocs-dev.md
+source_hash: 28a6987d8d205eb938c3b07a3ea16c5fb8a64be0771ad876348000e5667081c8
+content_hash: 7d8d6a1d619703f1f3634769ae6adec8a614b951fbbb69374d1b212b4105cdb4
+field_hashes:
+  name: fc064bb53ef891bef1660b3e035c62286f79db8232b55ac3f32333a1fcad3375
+  id: fc064bb53ef891bef1660b3e035c62286f79db8232b55ac3f32333a1fcad3375
+  path: 290a7d535c37343cacd24bca37f68351ca651d8daaf1ec173e76eefe3eb693ff
+  status: db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93
+  description: ce1f565b721110d5d678773af8038b5ee012f58ee32875b53cbc6320397cd5e0
+  tags: 2c7a33883dae915f617dd445973c9d2abf03ca1572b339857e76c05bf365d3a7
+semantic_tags:
+- client:teva
+- layer:data
+- owner:antonia
+- representation.markdown
+- source.document.markdown
+- type.desk.repository
+- workspace.desk.registry

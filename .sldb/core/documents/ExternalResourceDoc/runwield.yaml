@@ -1,0 +1,19 @@
+name: runwield
+path: external-resources/runwield.md
+source_hash: 81c4e42f9f2157ad84f0fe288f4e65db6de820e17eb32e9c5b80499434a49b5a
+content_hash: 536a526475535a2e2be8e310ec6039535480596ed84bb8cb6d7a175496344349
+field_hashes:
+  name: cdb52157e2406f80046aa22218f276dada2d296dbc05bf50defa0a8684247b70
+  summary: 7018768e3058bf921d5b1905c1c3710e6dd7e0f014f850cd4e480184aca14022
+  page: 974f5e246e0023fdf21bfc593820ad4732686182b334dc8703505b364a65cc1a
+  usage: 048e01df0edf0f40952356cca0616a1cfcd6fd8a2072bc8fde8699de6dc8a37b
+  tags: 92ba7a5bce02fa98eab962afbf55d38e9d221c845b46c817d5a105818907aa8e
+  installed: fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:runwield
+- topic:agent-harness
+- type.external.resource
+- workspace.external-resources

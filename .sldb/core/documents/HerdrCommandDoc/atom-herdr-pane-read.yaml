@@ -1,0 +1,26 @@
+name: atom-herdr-pane-read
+path: desk/atoms/herdr/atom-herdr-pane-read.md
+source_hash: 52b0e89d3eac98bcc62c24207ea0f935498584a4b26ed2ecf7b010887775055e
+content_hash: 0b081ef7c8b9e5ebd9fa1443f8b1d047eca7ec5b236a5bc4e614c754e991af52
+field_hashes:
+  id: 1c349bf4315800790011ebf1816c3509ec4f14e6fe962584625000a57cd150ac
+  command_path: abd21d6a7fe75a518d47de87d86328e5db311f6689992075b2466751e01aef25
+  command_group: b09dcc9daea96f63af6a705986e8fe3698bc0191cdbc52e87e3ac52afef3145d
+  synopsis: 2725a53ceca0ea08d6b66c583424a0677ca3691b737551cb1397ae5f541c6d06
+  syntax: 0129085d2fabdb910736fa47bfa73114385898a7511cb0ea840eba4043c40208
+  arguments: 8d5c91053b33b368794bdccf9b136a0212e8913f3bf71f69c16d5e9c917eb180
+  tags: b73d11ff7e3e93363bca61e91a45307133caa0d581dc8affb6eb1207392a76f8
+  returns: 3892c27c7887bd6e40509116219a95ac69626b3d78e18001e732dd1635f2a227
+  returns_jq: 3892c27c7887bd6e40509116219a95ac69626b3d78e18001e732dd1635f2a227
+  example: 037f982402a6097c11ebb2aa1dcc5c927e879e0dbcc616619d0d402bdb5efc22
+  errors: 65a64b91c2cd5ba8aaedf7ddce84e4e13ebe535cc17b5a45f15817c6b98e5da1
+  notes: bdd96a7099588fb27b89802750620c01b6f8d42509c02646d5e0023ee365f215
+  provenance: fbf38a99a6f2bf21ad23faf4bb5bb0a150b1106cae1dadbc80a6602c153eff90
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:pane
+- type.command.reference
+- workspace.desk.atoms.herdr

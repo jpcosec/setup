@@ -1,0 +1,18 @@
+name: repo-traderbot
+path: desk/registry/repo-traderbot.md
+source_hash: 4db62763b56504f269211953274500535d957df3958d8a41cffe0bf32a0f10aa
+content_hash: 6e6b75cca1fcb81b9fc1cb8be9a4f513782593a45695b3be61f2f6daf5c05f50
+field_hashes:
+  name: e08d1368b44987b91db051739a7c794f3c49eae131a7c05191b71305546f37b3
+  id: e08d1368b44987b91db051739a7c794f3c49eae131a7c05191b71305546f37b3
+  path: 62c156122d9979ef6a6d1da4bb88f3cca391d32cd741c691cb0e9a6593b4359b
+  status: db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93
+  description: f21b6ddc904c5a6a38782e30043ac7a26e5084c4bd5a4a92a199e193626c193b
+  tags: 3467f4852a4b1912157a21f207904365edc5597b54f105ef41af4522c04cd8f3
+semantic_tags:
+- layer:app
+- owner:jp
+- representation.markdown
+- source.document.markdown
+- type.desk.repository
+- workspace.desk.registry

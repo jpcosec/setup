@@ -1,0 +1,25 @@
+name: atom-herdr-session-stop
+path: desk/atoms/herdr/atom-herdr-session-stop.md
+source_hash: 4f622dba332f45825f9115aebccc0117b460fa182b93761ee9f77bc42679b389
+content_hash: a80562554e584d22addb875cb58081478bd36f49b27537a8feb993253a1d3996
+field_hashes:
+  id: 8fbac3e834617f0b56106339831015d9d055e2838f2324b4e31ab0ff5d35c341
+  command_path: a9c3d09201d7acfc563d0cf325165f484233028d844343a2fcbdab9f71c54064
+  command_group: d4cd9053a12d5c8ed47e7b71a96e426a7ba4be9cf2deb5ae0b514f1c6749ed1d
+  synopsis: 07177f358e0f995a2722f54c637db8eeb2364445ed3bab29381c48b749a4d3b2
+  syntax: b33dd86f484b10f03dfebcaf25987af8b9fca9e71617d31bac45a69e5fa0b2c5
+  arguments: d3fe42a6127ebdc9a2294ef538f0d48a75cd89dde0dbe4c6e44c5b1101ba9861
+  tags: 5e85eb7d29d87e6a9f25a468f3d5a32575adb8c6dfd19dd8e1e9c0d31b6791a5
+  returns: 313892942fed2c137c2f097c26bb02ebe9c8263f52c6ab4ab15d57b3bf303ede
+  example: 012019a09a021e8d4d0b75fc255738449ad490f69834377d5005bf8ef3b30065
+  errors: 09d5833ee823f9bde6a48c438af92c50d949e754732abb7bd61116b3d97608ef
+  notes: 12ff99ba4d6c36b966a5e8c67d913fdb15b21df302d4697067dc3ac4bfa5cce9
+  provenance: a7783601263c09fa67419b2d50ac705fa519a657d8c01fc706fc989c3a5909ba
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:session
+- type.command.reference
+- workspace.desk.atoms.herdr

@@ -1,0 +1,21 @@
+name: lazygit
+path: external-resources/lazygit.md
+source_hash: 768bf6a62f0142de2c2515664e7e4071e543fda078311f1d50744d22a20a64d3
+content_hash: e37acecc73fb5f875ec0fc6cd1e784f7d98ea8c70db9ef795972e2b432f45f27
+field_hashes:
+  name: d2ddb12bb6d05d24f85e19294c90038b21561384a847505691c9408675356767
+  summary: e2a9a1f4ac4f0314b2775653ddb152b0d64db670a699ea5105edf1719f93b53c
+  page: 10663378093fd3352ba3f790906d6c2602ecc12b6196e3c59f4cfac5c2bcb825
+  usage: b10277b06810f3fa796c45c7a2dabddb6c07bc577814e74151105174182d3313
+  tags: 91ed75c5f5c962a968608c408d0949331b4d4a581f63d09e23cf34ba681175dd
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: ae60b02fceab431d0ae3fb4bfacf521656290834283d3fd7647e9ba353f4909d
+  status_notes: 98991bff2741e3e9844c2707660bd3876c8baf8cc3e1385ac615f2d36a9e3eea
+semantic_tags:
+- layer:cli
+- representation.markdown
+- source.document.markdown
+- system:lazygit
+- topic:git
+- type.external.resource
+- workspace.external-resources

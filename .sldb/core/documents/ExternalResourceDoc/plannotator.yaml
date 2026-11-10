@@ -1,0 +1,22 @@
+name: plannotator
+path: external-resources/plannotator.md
+source_hash: 0a2afab429648ba2876812f0756701fbae026b900b5c21a3f66701db465e9409
+content_hash: a2102a2480d101dc83d2f57c3bdb523c5f38e01958cfb2d8e1ec35b85155b9cd
+field_hashes:
+  name: ef4f38a5ae78709aa78f6a3e093e47fb5757a64da84f5a58be198dc48e2693ec
+  summary: d318531d7f03411c10a4b0c76932919f7b483aef2c77f0820dbc5b7b1c99a924
+  page: 112881cec0dcd634b8ae421013581f1d96178085dcaabe1573dcf6d87436f326
+  usage: 45486f8aadd1e88387ed9e1821f41e40731efec32401f2cb2fc27a943f8aea57
+  tags: be8f42b2696975fb1a7b26e979936bb1217698a04bc01ca90e9a903c18aca98a
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: 0fbc6034eea85e489aa82b8e264ddb2d210418f3d7a3d77174a9baf72854002c
+  status_notes: 8b2811736fe0bf27725531b68f78e9ad081b6ff64a843be359303a1a32df39d6
+  issues_log: e05e51a9f480544f7bad81d787e80d394120c2210d9b1ae2961e59709f0d40c5
+semantic_tags:
+- layer:agent-hooks
+- representation.markdown
+- source.document.markdown
+- system:plannotator
+- topic:plan-review
+- type.external.resource
+- workspace.external-resources

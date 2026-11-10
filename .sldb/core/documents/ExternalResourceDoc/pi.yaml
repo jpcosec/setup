@@ -1,0 +1,21 @@
+name: pi
+path: external-resources/pi.md
+source_hash: 35389097027b94ab075668e89c756a37f31d2c515bb100f7e826403bcdaf1769
+content_hash: 3036b7d7150fe87149b10b4c18a69799bc1927446c753427ad4d83bdd3f58032
+field_hashes:
+  name: 4a371868027b993c57e95f1063d2096fe6e79c17d6ae429fb6ff2baa0339cba0
+  summary: 9a65ecf9cbed17eefc3d911cae6ddef0306872080c9025962af20b34223418a6
+  page: b19caf5f2898f8ad103fcc94d8701d4e5fda3855621184d6e31de147bc400dcd
+  usage: 8769e6cb08882039f354482063fecd3d553f78d931b154c4a187038ecacce911
+  tags: 5dc542474a560351eaf9bbf8b68567cc2597f848e99ab8a161a228d9ad7b9aa2
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: 6cf14411a647dc64a7b959679b1843780a8425143f2a8f4083bdfd0301b49e66
+  status_notes: 5875ccf8a5046670e4435149511bfb9193cddd0c60f0525cb198ed2e1734db4d
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:pi
+- topic:agent-cli
+- type.external.resource
+- workspace.external-resources

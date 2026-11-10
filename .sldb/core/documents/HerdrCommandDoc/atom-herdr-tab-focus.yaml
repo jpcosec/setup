@@ -1,0 +1,26 @@
+name: atom-herdr-tab-focus
+path: desk/atoms/herdr/atom-herdr-tab-focus.md
+source_hash: 25367e6dcdc5466b4ab3614f54c431c31447e6efb3bcb6d10b90f53b4bc04557
+content_hash: c0a8da33a377307b24bef43c987ba68a06096d60040c25138c07575e82c63281
+field_hashes:
+  id: 4ab02a0b098f0b82ef95f2356dbc1193428ab603735df263d7c3bfbd80ec9b2e
+  command_path: 571c0ef624f992666f1349b905afde45b6e21e22863dc34f0675189135e4c699
+  command_group: 6845cfa533c61a5eafa685e996c9ea37d2c6443cacedb28c3eed0156fcdbc488
+  synopsis: 1cf16e1ea9150227daffa3352ebcc345eb7e135980bb44cdd920a04882fa055f
+  syntax: 64b59832082c32b72615c71fc30b4e73b7ad7147c5898fe69b904107d8d57d04
+  arguments: f432f1ff849fc39ad8deb6ac4e7451cd2b35ffe2cfd0ca8f4fa8173b248b9838
+  tags: dda564050cdf0cfebb0a428d61efa43f179e8efdcf14bbde17e1dd78ae3404d0
+  returns: 838467fc11a14b01cae9528021c4a1a37b631e285a3b7c460421481019cca598
+  returns_jq: 96eef69510cd3af6e9d73b95f06429d48fa21feb6f3853370bf56ebfb3f86288
+  example: 63d7f22eaeb69517cf01f883296d08f2a8e61a0265d9225c807ff5643aa86acd
+  errors: 84da3de11aaf8bb29c7f8094a5f7f56b15cc8c584976108aee5e2e17ea42f0de
+  notes: b789a51a72a7f4814144e96e74a2fca69112250fbbc19a34f5e3e2aadc226743
+  provenance: c7d4d0c04171d6f434101ca3c1fe3748ccbbe164bc4246622e295c34da7603aa
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:tab
+- type.command.reference
+- workspace.desk.atoms.herdr

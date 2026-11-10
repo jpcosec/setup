@@ -1,0 +1,25 @@
+name: atom-herdr-channel-show
+path: desk/atoms/herdr/atom-herdr-channel-show.md
+source_hash: b11a4c884e024af8b66f7fb84b6c517f5e25fed0d4ce8a556be12f7cc239636f
+content_hash: 91f102c3bd08a143b3a223cf0d1aef32a2655fe75e4d88f218dd1fb282b348f3
+field_hashes:
+  id: f19ed373d20b9082dc5047e126df93e6105b0c5897f0fbc3c37698b9de291aaf
+  command_path: f5ee1316a5fb8ce093d2daa8431648f10d3dfa9abc5d27ea2321376557884a1b
+  command_group: 600cf537d5ece9a67febc1d13842676596a106535c943833984da3227b6fb10f
+  synopsis: fe219749d5e6a0b9d9dce9bcb13d67abd843317b3ad4ca2e42c787fc077baeb6
+  syntax: f5ee1316a5fb8ce093d2daa8431648f10d3dfa9abc5d27ea2321376557884a1b
+  arguments: 12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126
+  tags: 8cdb0c2ef2e5f60b1eae4b0b1a1a2e2dc96fdccdfeff554be21a6131899f81ff
+  returns: 21bf1b1fc0948a9cfeeb9de3e7214e83e3476e5442f42d07521412e52a9df350
+  example: 8948058549c36b48017b8958480d70411f5b9f99102d3a3683a7d2f77a043a02
+  errors: e63371150e3a53a6eef1e74caf9fa8e08a4e4caf44a6034f0effd37000bdb521
+  notes: a5d0a99bba709ce605d7a0da71e966fc45efffa18cc7c5f57e481d1590921198
+  provenance: 6425bee2e500a0451c5083997808ab3745b0fd527fdb3d36e5c4ea6ac20fc855
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:channel
+- type.command.reference
+- workspace.desk.atoms.herdr

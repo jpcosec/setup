@@ -1,0 +1,21 @@
+name: yazi
+path: external-resources/yazi.md
+source_hash: 851634265651031fca12a0643d0cf5ca45d34ba2e2e98b03fda1b160f7003d74
+content_hash: eb4355fa75bb416a665f2133b5c483c02737f061791a603259623b3fd4f62ca9
+field_hashes:
+  name: 994ea6da899653a05d900d4c68264b3fc81813f56ecc8b4752738999dfd6619d
+  summary: 58d6d980903097e311a782ad7daa2fc7070abe0e902946260eac6e8f1e5bdcf5
+  page: 3b89537450ddbeb5eb554cc01ff27e004b56721e6725cf430c9448c4fa57e63a
+  usage: 263ad454a8e37b91bd006357da3ca4adb6e4d339e6d8cba4e2c50657b0e284c3
+  tags: 9731ca659d50f5e4b3fa5141306ae6d7b01ca8c86c7d7737af7467f22aa33bee
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: 41eda9ffdf455e39d4c7c8c1f7c7df0ee4835e26a8ea85f791673026d231d3cf
+  status_notes: f9eec0329baf289b41607038f3080fb6036a14fd7a0271a92bea9ff8fb91bd95
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:yazi
+- topic:file-manager
+- type.external.resource
+- workspace.external-resources

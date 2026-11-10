@@ -1,0 +1,18 @@
+name: repo-antonia
+path: desk/registry/repo-antonia.md
+source_hash: 7b80e1c7dfdc1ee9fc8dd354cc3e271a28d983ff3ddecf84fa89a895df863e5f
+content_hash: dbd8dc1f5984908a9568341ff3fd38ed7dc8aa6a359303a22bbffb503b98357a
+field_hashes:
+  name: bc147e5c4aafc5ff31a6a9d446ee6c5b93feb5645ead25068724e86497318e96
+  id: bc147e5c4aafc5ff31a6a9d446ee6c5b93feb5645ead25068724e86497318e96
+  path: 3a65bb90a32a7895b2eff468d9a48bff2b7ce85be50b2408303abdcf3939a21b
+  status: db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93
+  description: 9b56d2ada8fad6008410b3aed7e3a92605a71e132ed1c9f70b4da74cb4f50631
+  tags: 02da9f04015a0ddb06d27e6ed8ca64175bb168d5c2b4a32c1501b6df89e4aeba
+semantic_tags:
+- layer:ecosystem
+- owner:antonia
+- representation.markdown
+- source.document.markdown
+- type.desk.repository
+- workspace.desk.registry

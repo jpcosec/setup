@@ -1,0 +1,19 @@
+name: editable-design
+path: external-resources/editable-design.md
+source_hash: 5b14f206b422ae4f9aed0bdab888845ccd373012ece889d68a6ba234dfc645cc
+content_hash: 52fa2f0e9589633a3f509465a80b90573c83c0dda849f1ef87f0976e988222ed
+field_hashes:
+  name: 58feaf2b4efe6f4704fb99d14f29c68635fea0edeb43bb93408ea2466e209833
+  summary: 915af46ea8c9ce11bcb2ca4a598b173961754b3ae9726244dea28a4ac531d1a6
+  page: 310c8a0952fc2df50f69e4f0e9b309abca622717d5fd9e24a01f6098b1c5fa75
+  usage: 194959c83daa98b0534d0f9e145f8d92e091b613f88173fea9d8f7d912eb5191
+  tags: 365b767987a0b6f3eb3a0b5164cf98923103bbc6608d85bb2adb97e4cb5dd224
+  installed: fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa
+semantic_tags:
+- layer:agent-skills
+- representation.markdown
+- source.document.markdown
+- system:codex
+- topic:visual-design
+- type.external.resource
+- workspace.external-resources

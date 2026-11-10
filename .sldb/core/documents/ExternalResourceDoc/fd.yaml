@@ -1,0 +1,21 @@
+name: fd
+path: external-resources/fd.md
+source_hash: af07b4e13a9b9768c1176481b83ccb98eef7a1a7b00bc02209579c5afa4cd8d6
+content_hash: b77ae89821948d23c4a335f898d75b19d7128a60f6268aab92d59e74f53cdb74
+field_hashes:
+  name: f75cd7a324dbc1930601c75bfd39a368f755514ea71daa2f0c7e3e3ff5a80356
+  summary: 7f6e08e8aa7a9da960da8bcfa5007595aa89e44ffa33a8e555e5991f85db1dda
+  page: e49825bdbab2f22b09389e18dea3b97f95d959edaec02cd08e2dd20f1537d16c
+  usage: 5588df576ae6c1dba8d2434b7dddc18de9576f38500b028c8f2e43b6284dd815
+  tags: 9cf15a2fa1a9d860702ad7142080f6a52bd96c18b54df13c9e6c9ef2fb5a190e
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: 3b665c58fbe67301be40c003b5256968a45eba816820d40a93b2c11f01869457
+  status_notes: 9874cecbac6cf3a0ea44f3424d3a16899b9726a79d2a4a4b6913e4dcfef60e50
+semantic_tags:
+- layer:cli
+- representation.markdown
+- source.document.markdown
+- system:fd
+- topic:search
+- type.external.resource
+- workspace.external-resources

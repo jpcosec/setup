@@ -1,8 +1,13 @@
 # Install scripts and README findings
 
-Status: deferred
+Status: resolved (2026-11-10)
 
-From a review of the uncommitted working tree (`README.md`, `wezterm/keybindings.lua`, `nvim/lazy-lock.json`, plus the untracked `install/lazygit.sh` and `install/nvim.sh`). Nothing here is fixed yet.
+Re-verified against the current scripts and README on 2026-11-10: all six items
+below are fixed (`mkdir -p`, `curl -fLo`, empty-version guard, architecture
+guard, temp-dir cleanup, and the README no longer promises `.bak` backups).
+Kept as history.
+
+From the original review of the uncommitted working tree (`README.md`, `wezterm/keybindings.lua`, `nvim/lazy-lock.json`, plus the untracked `install/lazygit.sh` and `install/nvim.sh`).
 
 ## Real bugs
 

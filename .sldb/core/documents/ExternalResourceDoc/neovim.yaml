@@ -1,0 +1,22 @@
+name: neovim
+path: external-resources/neovim.md
+source_hash: 6d8e46f6f777ffd3d47d19e6a583ce09d0a31d203abccb8abe3cf90118652145
+content_hash: 3cecb014c4da53912403431d52211dcfe8368ce4fc661a691d18afaefa8d636c
+field_hashes:
+  name: 3f143896d4a685691679b936d622d0a8473ba7c75e176dd02272830f862c1235
+  summary: 941695870a207c5172cf1ad3240d5abd2cef9ca6bc0003673d4ba19711a8aad8
+  page: 74defbe8d1c341a0d80071cf4e2fa80aecae91f45561d65795360cbcf5b4be87
+  usage: 4685e74a170ce67b06219f3e7b60f4dc5575e7154f73ed3c246e016c2a0f0e61
+  tags: a13a155d8d2ee19f922c89f58dda6421220e609bb855ad6c96748442b4e3b2a8
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: 12af15cd6fa2f3023f14c8e93c51ef586a5a670f846aba0760d967158b5f20f3
+  status_notes: e3ea7c7bb150779e6df4c578287378ba4c1cd08185c562370055340aafcbf98d
+  issues_log: 3465458c2ad2144a02d5bfee7353a9cf1333c8f3b617b7a5ecb6079122f82466
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:neovim
+- topic:editor
+- type.external.resource
+- workspace.external-resources

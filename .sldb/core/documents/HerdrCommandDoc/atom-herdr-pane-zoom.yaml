@@ -1,0 +1,26 @@
+name: atom-herdr-pane-zoom
+path: desk/atoms/herdr/atom-herdr-pane-zoom.md
+source_hash: 565ea5073c8823318aaf5d20c9a5a618aa410170cb57fdba00213c28924d527d
+content_hash: 4dc73752fa541cfd2c8bec3240f4dd0e1eb7c951b90d2445ab80d1eeebefc13c
+field_hashes:
+  id: c9f915347c11464cbc83224a031b81ef3d53e622eac3ca1d7a201455151fb0ac
+  command_path: 246bc9a4beba54a11100c433f42954c0785f3e7f666810bdfdc42ab60dcdf5ef
+  command_group: b09dcc9daea96f63af6a705986e8fe3698bc0191cdbc52e87e3ac52afef3145d
+  synopsis: e08f103c2bc07e9ebae127917287d087bf34ccc6b20b91920f5d303ecb8a8d3f
+  syntax: 8155f662c7e43f5837fb2111739a1af2ffea308e195121f8b5e5848766da7384
+  arguments: 9337bf65f18d83ac5cbd2eb18c3c4526906509601dd83a641fd3920120d210ef
+  tags: b73d11ff7e3e93363bca61e91a45307133caa0d581dc8affb6eb1207392a76f8
+  returns: dd16bdbddbde39a68ae21339fcfb97200ab4996a947aa1d20cb042a3c2302aad
+  returns_jq: 3345c0e2ae48269b0c9c7dcb23fec6ead7f87f565f740e2cd161951ee51639ab
+  example: 1baf3d14e528000b0071a35c41f69fee6637daaed5b0d82a536d128fb7b9d45b
+  errors: f99cb17847c50ed29bc578cb099d5dcc400619748bc9007d1e6411a683ffc00a
+  notes: b5f4882903f33c79318a3bf2fbf5cf3a9e8ee8b6bec2e67cc3bbcfa98bffdef8
+  provenance: bb1f44bf153411b5bbc1fe1d1fa48092a8bbd0cf609994fb5953619f2938afcf
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:pane
+- type.command.reference
+- workspace.desk.atoms.herdr

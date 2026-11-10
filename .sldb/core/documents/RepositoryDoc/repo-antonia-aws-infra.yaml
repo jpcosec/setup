@@ -1,0 +1,18 @@
+name: repo-antonia-aws-infra
+path: desk/registry/repo-antonia-aws-infra.md
+source_hash: fb00e07daa551be56eaee4122a71e192d5f896393cec5c63abb6fba2010fb5ab
+content_hash: 9178a11e9304b120c546bb24a5e15f33ba9f5e5bc2af6c4f5efe5b784b8dbdc1
+field_hashes:
+  name: cdfad1d5391a9fbf3fe69e3c81ee83e613d36b73bf452c88a5b67c364f92bf9c
+  id: cdfad1d5391a9fbf3fe69e3c81ee83e613d36b73bf452c88a5b67c364f92bf9c
+  path: b887e0e1ecb966ba6081f6063bcfb580bc25ff3a81b602da0df6df389736cbeb
+  status: db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93
+  description: bda473a2f83feab0215d857f8bbb5ea2c19de4e897955b6d0ce647c45827ecae
+  tags: a39ac80a6017e8da826fadcb0cdd4bf32e564512e3150524b33407c1691b6c08
+semantic_tags:
+- layer:infra
+- owner:antonia
+- representation.markdown
+- source.document.markdown
+- type.desk.repository
+- workspace.desk.registry

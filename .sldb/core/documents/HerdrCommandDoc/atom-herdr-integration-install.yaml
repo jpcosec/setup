@@ -1,0 +1,26 @@
+name: atom-herdr-integration-install
+path: desk/atoms/herdr/atom-herdr-integration-install.md
+source_hash: a0b6e15f7e11e63be2b60d7a34b759501b0bb246f611dd456be90d71439641c6
+content_hash: 0e164a00fb30d954b4875565c052a980f00a4fd9b1bfdfb22b64d4a055cef61f
+field_hashes:
+  id: c6f4e83d83dd0597d2b7dcfa7d63092a4b6a9166a3b99e3652e82ff0ca173eb8
+  command_path: 6c5533f7ab6c777be481a2f1018abcdb70be188dd1fd35e5a39ab8d6d5224e95
+  command_group: f2860eb54ca77635af70dd0361ee5450c2a482fc6341d958450d8d7f9054d0de
+  synopsis: b21efbf101b48fb557d2c85c222701e6219fb39519581b921787e69bf5a069ff
+  syntax: f19e6a55c954fbb47039ca1761d63aef2be5646d00e7f8c61a09c21ee05f0156
+  arguments: 01573a339e0d01832df5de812078770cef3323041a06aa0c0ae1c5f4762bfd79
+  tags: af4c8febd91790d03e87756b6dc7cf382c0a9ecbd243885f1d6b74da9b2f2a8d
+  returns: d82193ac0c8982d9154451da53df91283bf76c9f052116ebf36e5245f2969ee8
+  returns_jq: c47e10857c1b8b53dc3a42e5a13949394bbaa587e4ce75df3e6a761c41b4cd63
+  example: e66ee5c338bb2c2fabf2c3797c92df266ef63c9fd081acc706aaa3a92ccbb1c2
+  errors: cadcd6e25bf7aab65ede3c4e471a5aaa9379a625cac5a95d3647c6527dae7cae
+  notes: 6bb3d818fa575da4a9a1455227dad876fa1a9c6b50e7795a43c9b7af99d4f4ac
+  provenance: 56feb8aa06099c12bb91cbc0a30c10a238bd874cedafb5c0ff812bb65338762e
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:integration
+- type.command.reference
+- workspace.desk.atoms.herdr

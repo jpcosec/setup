@@ -1,0 +1,26 @@
+name: atom-herdr-pane-process-info
+path: desk/atoms/herdr/atom-herdr-pane-process-info.md
+source_hash: 0ec88e9363e87262ae2cfa07cc312b3fc7f8b917bcdbe6fe4ac416c5e076520e
+content_hash: a6b6ed690962185271dc0713812da381c18b834bc98cc9e35e8ff5743ad9f27e
+field_hashes:
+  id: 7764db774755699969c1741eb2df0e5dc6926ee9c5df9c6da32d0c8c3cb41c71
+  command_path: da51f94c85353536806a6a1a4587ad1b62ffb6b6d9d152b53805ad58d566c227
+  command_group: b09dcc9daea96f63af6a705986e8fe3698bc0191cdbc52e87e3ac52afef3145d
+  synopsis: fd32cb15b1c13eb79e08a716e1dda703558d4fff2dd814ac0b88c10d8402ddbd
+  syntax: cfd35b663edd44b3d16f35fc5de6aeb6d82a6f416773b49d8f3f06291efa064a
+  arguments: eb467964d6d8c2464eb96cf8551cf355fbb81a6b2485de32d81e93d540a4ccdc
+  tags: b73d11ff7e3e93363bca61e91a45307133caa0d581dc8affb6eb1207392a76f8
+  returns: 122c2232ac37f89abdc54c87dac2cb1cd0eef89c88f281fded77685711938496
+  returns_jq: 5afaeeffce0ca90cef9abf1fd0e2bde65f587b9ea38314187a09c08eab6ac72e
+  example: b7b24eeb903a9bb4356f5f7aa617d3ec65f45173a0c6f17f1d149bef1de775fe
+  errors: fe266906bd8fe8144030ea9a04d6d575a8cdcccdcd1763cc1208729d7e5047e2
+  notes: a886fab51bdb3a36ec4e0100d55ff481bc147634c0bf0c002ccfb38273c0dfe0
+  provenance: 8474884d4018ba403f89f240f3f0766cd1039ddc701aae827379a61a5fe429ca
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:pane
+- type.command.reference
+- workspace.desk.atoms.herdr

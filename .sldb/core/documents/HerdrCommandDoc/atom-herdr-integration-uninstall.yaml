@@ -1,0 +1,25 @@
+name: atom-herdr-integration-uninstall
+path: desk/atoms/herdr/atom-herdr-integration-uninstall.md
+source_hash: a7e7e30722349e14fb8746607aab5d6af19d511893e1428808afd07e74f73694
+content_hash: 5ec515fe585c9e7c98084f5be349746df8abfe88066168a5a95bf130122bdcab
+field_hashes:
+  id: d293cdf559e3f2f93ce9729cb386c628902d5f982fce683068d7e8d8456f635f
+  command_path: 0551b977446fa235d40f05d169ad50139c5b37324685bb93612a8dc98e2cb7c4
+  command_group: f2860eb54ca77635af70dd0361ee5450c2a482fc6341d958450d8d7f9054d0de
+  synopsis: 7b21d87a32c20ec3a219f57a69f3155c97d5a97da8f8d0af6575d7abeb715035
+  syntax: 656e58c6f0ca5aebd53bcbf6d9dc2f8d434a2206ed5507885d6b5503073e615a
+  arguments: 01573a339e0d01832df5de812078770cef3323041a06aa0c0ae1c5f4762bfd79
+  tags: af4c8febd91790d03e87756b6dc7cf382c0a9ecbd243885f1d6b74da9b2f2a8d
+  returns: e7b67be6d7301921d577f574bd5d8011fd284c7d51d46acdbb66417d41f1d0c5
+  example: b5c747e521d14306ecea6c14df7f2f2c5e6895353826afc6cbd35c9a6fdfb7b3
+  errors: 6a4064aa0506ec95a48cd8829f0214b0f015b464f28247d9d7531ee7cbc211d5
+  notes: 2af0b088ee51ec743459d520f01b1943b26f9413d97ed73a00258e4dd6189700
+  provenance: 9068abb7b581dd2feb46325e221e3982e7e7835b7e6353473979a9136e4e6c13
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:herdr
+- topic:integration
+- type.command.reference
+- workspace.desk.atoms.herdr

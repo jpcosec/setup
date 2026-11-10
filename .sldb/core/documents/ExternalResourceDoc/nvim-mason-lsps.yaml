@@ -1,0 +1,22 @@
+name: nvim-mason-lsps
+path: external-resources/nvim-mason-lsps.md
+source_hash: 58124092be1104e2f120eddc9d4e3d72a58c6e888ab6c6bf5d7df2d41dd097e1
+content_hash: 9efd1bcdcbdf57a04ae8e17b0bdcfa99bd9020cc2a2c334d0b84578ba1aab5c6
+field_hashes:
+  name: 81b66eab76b403ef865f935d16f822686a5d88181082419b696eb1acbd16a369
+  summary: f52506c2431704abe268ed2a41763cc5df4e422c551b44431f6d896755970ec6
+  page: fa70ed74155a9a3fae0392a54955884c68833f9644564be7210293bf1676c4e1
+  usage: 26abb9bab6780799b16252535e7934033a489e067b5984b4e62c8b751bbbdefd
+  tags: 0bd7ecf815b3fdca502dc1f20d61baf0198609324346426edd8342c0adbd57f6
+  installed: b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b
+  install_path: ce090a026e8b73efa965b9538088189b0fa20e9d7d4813f7adc5e9dc79810e0d
+  status_notes: 96ed74d414a66a6e6cc50d864bbb25f151adf5e0c7b2bdbc24bb2e1c86b62774
+  issues_log: 53aaf57cea575e57c683a1cb5e2faa3768de15068ef8f062deacbc4712a9888d
+semantic_tags:
+- layer:runtime
+- representation.markdown
+- source.document.markdown
+- system:neovim
+- topic:lsp
+- type.external.resource
+- workspace.external-resources

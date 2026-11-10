@@ -1,0 +1,16 @@
+name: AtomDoc
+model_ref: deskops.models:AtomDoc
+path: ''
+documents_index: .sldb/core/documents/AtomDoc.yaml
+sections_index: .sldb/runtime/sections/AtomDoc.yaml
+model_hash: cb4c5fbcc3f344a71738d664fd1cece2b4f83fa522c910b1d5b374f4c0993abf
+roster_hash: a36eb14fb0bc6905afd33d14a8d265f195712a2c21372995f725b4b3719328e9
+contract_hash: ee1a85c1da9ee8ba88d3094404d7771d03e738aad81a0995067fd55369e8b939
+documents_count: 3
+version: 1
+canonical: false
+family: null
+semantics:
+- type.knowledge.atom
+- workspace.desk.atoms
+base_models: []
