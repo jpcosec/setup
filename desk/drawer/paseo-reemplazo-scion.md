@@ -1,6 +1,6 @@
 # Paseo como reemplazo de Scion
 
-Fecha: 2026-11-27. Estado: **decidido por JP el 28-11 («cambiemos a paseo»)** e implementado; queda retirar scion.
+Fecha: 2026-11-27. Estado: **decidido por JP el 28-11 («cambiemos a paseo»)**; el código está listo, pero JP pidió seguir con scion y hacer el cambio el 29-11.
 
 ## Qué es
 
@@ -44,8 +44,8 @@ configuración en `~/.paseo/config.json`.
   la conversación. Paseo libera un agente inactivo tras una hora (`agents.idleRuntimeCleanup`).
 - deskops: `dispatch.runtime: paseo` (jpcosec/deskops#13, merge `cbcf3b75e`); `~/herramientas/deskops` está en ese
   commit. Prueba real con pi: ejecutor en su worktree → reap integra → tester PASA → reap deja paseo vacío.
-- Los desks de SLDB_1 (deskops, sldb, IR, graph_ui) pasaron a paseo: ejecutor `claude` en modo `bypass`,
-  tester `pi`.
+- Los desks de SLDB_1 (deskops, sldb, IR, graph_ui) se pasaron a paseo y se revirtieron el mismo día: siguen con
+  scion hasta el cambio. Para hacerlo, revertir los commits «desk: dispatch vuelve a scion hasta el cambio a paseo».
 - El daemon corre como `systemctl --user` `paseo.service` (127.0.0.1:6767, sin relay).
 
 ## Falta
@@ -54,3 +54,18 @@ configuración en `~/.paseo/config.json`.
   `ftcourier-scion`. Esperar unos despachos reales con paseo antes.
 - La identidad que despierta un desk (`identity.command`) sigue con `scion message --wake`: pasa a
   `paseo send --no-wait {agent} ...` cuando se use.
+
+## scion actualizado mientras tanto (28-11)
+
+- Fork `jpruizAntonIA/scion` con merge de upstream `v0.4.0-preview.4`; `main` del fork en `1318fb842`. Se conservaron
+  los parches propios: el listener de la API del hub para agentes, los hooks deskops-tools, el build por stdin y las
+  plantillas de deskops. El harness de pi es el de upstream, con DeepSeek como modelo por omisión y `DEEPSEEK_API_KEY`
+  como única clave (con la lista de upstream, el secreto del proyecto terminaba como `ANTHROPIC_API_KEY`).
+- Binario: `~/.local/bin/scion` = `/mnt/ssd/herramientas/scion-fork/1318fb842/scion`. El anterior quedó en
+  `~/.local/bin/scion-27ea36b8`, con el respaldo de `hub.db` y la configuración en `~/.scion/backup-27ea36b8/`.
+- Web: `~/scion-build/web-v0.4.0-preview.4/web/dist/client`.
+- `sciontool` nuevo en los contenedores sin rehacer imágenes: el server corre con
+  `SCION_DEV_BINARIES=/mnt/ssd/herramientas/scion-fork/1318fb842/container-bin` (montado en `/opt/scion/bin`, primero
+  en el PATH). Un `scion server restart` sin esa variable vuelve al `sciontool` de la imagen (f6e623c69).
+- Al arrancar, el server reescribe `~/.scion/harness-configs/*` con los harness que trae embebidos.
+- Probado: agentes pi (deepseek-flash) y claude (oauth) en mepu-scion responden.
