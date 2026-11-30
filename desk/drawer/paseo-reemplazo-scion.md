@@ -69,3 +69,14 @@ configuración en `~/.paseo/config.json`.
   en el PATH). Un `scion server restart` sin esa variable vuelve al `sciontool` de la imagen (f6e623c69).
 - Al arrancar, el server reescribe `~/.scion/harness-configs/*` con los harness que trae embebidos.
 - Probado: agentes pi (deepseek-flash) y claude (oauth) en mepu-scion responden.
+
+## UI web en la tailnet (30-11-2026)
+
+- El daemon trae su UI web (`features.webUi.enabled: true` en `~/.paseo/config.json`). Sigue escuchando solo en
+  127.0.0.1:6767.
+- `paseo-tailnet.service` (unidad de usuario, `~/.local/share/paseo-tailnet/forward.js`) reenvía
+  100.98.206.22:6767 → 127.0.0.1:6767. Abrir `http://server:6767` desde cualquier equipo de la tailnet.
+- `daemon.hostnames`: `server`, `server.tail21161f.ts.net`, `100.98.206.22` (si no, el daemon rechaza el Host).
+- Sin contraseña: la tailnet es la autenticación. Si hace falta, `paseo daemon set-password`.
+- HTTPS con `tailscale serve` queda pendiente: Serve está desactivado en la tailnet y se activa en la consola de
+  admin.
