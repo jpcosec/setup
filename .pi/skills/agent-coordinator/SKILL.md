@@ -167,6 +167,35 @@ bash ~/setup/herdr/coordination.sh dispatch wN "<task>"
 - Workers that write code should each run in their own worktree
   (`herdr worktree create`) to avoid edit collisions.
 
+## Remote machines: robocop2, the executors' server
+
+`coordination.sh agents` only lists the herdr agents on this machine. robocop2 is a separate server, reached
+over Tailscale SSH. It is a saved herdr machine (`herdr machine list`); its own terminal calls itself `server`.
+Its herdr has its own agents, and one of them is the **coordinator session**: it launches executors for the
+desks through scion or Paseo (Paseo web UI: http://server:6767 from the tailnet). Learned 2026-11-30.
+
+```bash
+ssh robocop2 'export PATH=$HOME/.local/bin:$PATH; herdr agent list'   # find the coordinator's pane (ids change)
+scp msg.txt robocop2:/tmp/msg.txt
+ssh robocop2 'export PATH=$HOME/.local/bin:$PATH; herdr agent prompt <pane> "$(cat /tmp/msg.txt)" --wait --until idle --until done --until blocked; herdr agent read <pane> | tail -80'
+```
+
+- Look the pane up every time: pane ids (`wB:p4`) are not stable. Pick the coordinator by its terminal title,
+  for example a title about scion, Paseo or the lab. Do not pick an executor that is working.
+- It does not see this conversation. Write a self-contained message: the repo, the branch, the task ids and
+  the question. Send long text through a file, as above, so the shell does not mangle it.
+- Ask before you dispatch. Launching executors needs JP's OK: they use JP's Claude account, and runs have hit
+  `limits_exceeded`. Keep it to one or two executors per repo at a time.
+- How a desk dispatches: from the repo's desk, `deskops dispatch start executor|tester --task <id> --root .`
+  launches the agent in scion or Paseo, depending on the desk config.
+  - The desk needs `dispatch` in `desk/config.local.json` (runtime, workspace on the server, the roles). It
+    also needs an `integrate` block in `desk/config.json` (remote, branch, `mode: pr`, suite). A desk without
+    them cannot dispatch.
+  - Each executor works in `.worktrees/<agent>` on `deskops/<agent>`. `deskops dispatch reap` brings its work
+    back as a PR against `integrate.branch`.
+  - Only a full deskops task is dispatchable: goal, scope, an executable validation, and its atoms and pills.
+  - Repo clones on the server live under `/srv/repos/<repo>` (-> `/mnt/ssd/repos/<repo>`).
+
 ## Raw surface (when helpers are not enough)
 
 `herdr agent prompt|wait|read|send-keys|list --json`, `herdr pane send-text`,
