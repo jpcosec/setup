@@ -196,6 +196,29 @@ ssh robocop2 'export PATH=$HOME/.local/bin:$PATH; herdr agent prompt <pane> "$(c
   - Only a full deskops task is dispatchable: goal, scope, an executable validation, and its atoms and pills.
   - Repo clones on the server live under `/srv/repos/<repo>` (-> `/mnt/ssd/repos/<repo>`).
 
+## Batch executors without panes: `pi -p` + `--fork` (cheapest for many tasks)
+
+When a board has many scoped tasks (10+), run executors as background `pi -p`
+processes instead of panes, **always forked from one base session**. Learned 2026-11-13
+in MEPU (UI-8): 95 executor sessions started from zero, averaged 63 turns (up to 175),
+and 99% of their tokens were the growing context re-read every turn.
+
+1. **Base session once:** `pi -p --provider deepseek --model deepseek-flash --session-dir <dir> "<read the shared
+   rules, the design doc, the code map, how to run tests/build; end with a short summary>"`. Keep its session path.
+2. **One fork per task:** `pi -p --fork <base-session> --provider deepseek --model deepseek-flash "<task id, exact
+   files to touch, exact commands, where to write the delivery file>"`. Launch forks close together (cache TTL ~5 min).
+3. **Closed briefs:** list the files and commands; a brief that makes the executor explore costs more than the fork saves.
+4. **Measure:** usage is in the session jsonl (`message.usage`: input, cacheRead, output). Compare before/after.
+5. **Detect failure:** after launching, check each log within a minute; `pi -p` exits quietly on errors such as
+   `402 Insufficient Balance`. Never report «running» without seeing the process and first output.
+6. Keep scripts, logs and local test state out of `/tmp` (a reboot wipes them): use a persistent folder next to the repo.
+7. If executors share one worktree they step on each other (lost commits on rebase, half builds). Prefer one branch
+   per executor on top of the work branch, integrated by the coordinator.
+
+**The review council is not an executor.** Council agents (agy, codex, … in their own herdr panes, own providers)
+keep their context across reviews: dispatch reviews to their existing panes, never fork them, never clear their
+context, never spawn new council agents when their panes exist. The fork pattern applies only to `pi` executors.
+
 ## Raw surface (when helpers are not enough)
 
 `herdr agent prompt|wait|read|send-keys|list --json`, `herdr pane send-text`,
